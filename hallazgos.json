@@ -1,11 +1,11 @@
 {
-  "snapshot_utc": "2026-11-28T23:36:11.158761+00:00",
-  "exported_utc": "2026-11-28T23:36:11.843253+00:00",
-  "count": 208,
+  "snapshot_utc": "2026-11-28T23:41:19.030144+00:00",
+  "exported_utc": "2026-11-28T23:41:19.690073+00:00",
+  "count": 209,
   "total_audited": 320,
   "pending_initial_sends": 0,
   "uncertain_initial_sends": 1,
-  "sent_awaiting_ten_days": 111,
+  "sent_awaiting_ten_days": 110,
   "method_note": "Independent AI-assisted audit. Observations are bounded and not editorial rulings.",
   "cases": [
     {
@@ -10431,6 +10431,63 @@
       "included_in_citation_reach": true
     },
     {
+      "id": "L300010",
+      "title": "Unlocking the potential of real-time ICU mortality prediction: redefining risk assessment with continuous data recovery",
+      "error_type": "validation-leakage",
+      "journal": "npj Digital Medicine",
+      "publication_date": "2025-11-28",
+      "doi": "10.1038/s41746-025-02114-y",
+      "source_url": "https://www.nature.com/articles/s41746-025-02114-y",
+      "area": "Sin clasificar",
+      "severity": "Alta",
+      "study_claim": "El modelo pronostica mortalidad en cuidados intensivos usando datos disponibles en tiempo real.",
+      "observation": "Las condiciones de evaluación depositadas en tiempo real anteriores imputaciones sobre observaciones futuras completas.",
+      "consequence": "La discriminación prospectiva requiere imputar cada dato sólo con observaciones disponibles hasta entonces.",
+      "citation_count": 18,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4416794562",
+      "citations_as_of": "2026-11-25",
+      "location": "Métodos; dataset.py; main_model.py; diff_models.py; utils.py; resultados temporales.",
+      "evidence": [
+        "Los grupos de carga completan secuencias de admisión.",
+        "Condiciones de evaluación en la máscara completa observada.",
+        "La atención temporal carece de una máscara causal.",
+        "La máscara causal definida tiene cero llamadas.",
+        "Dos controles independientes muestran que los valores futuros alteran las salidas de tiempo cero.",
+        "La truncación de prefijo elimina esas diferencias exactamente.",
+        "Contrarrevisión independiente sostenida Alta gravedad."
+      ],
+      "limits": [
+        "Los pesos publicados y los archivos listos para el análisis no están disponibles.",
+        "El rendimiento corregido exacto sigue siendo desconocido.",
+        "El código experimental privado puede diferir.",
+        "No se infiere daño o mala conducta a los pacientes."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "observation": "The deposited real-time evaluation conditions earlier imputations on complete future observations.",
+        "location": "Methods; dataset.py; main_model.py; diff_models.py; utils.py; temporal results.",
+        "evidence": [
+          "The loader groups complete admission sequences.",
+          "Evaluation conditions on the full observed mask.",
+          "Temporal attention lacks a causal mask.",
+          "The defined causal mask has zero calls.",
+          "Two independent controls show future values alter time-zero outputs.",
+          "Prefix truncation removes those differences exactly.",
+          "Independent counterreview sustained Alta severity."
+        ],
+        "limits": [
+          "Published weights and analysis-ready files are unavailable.",
+          "Exact corrected performance remains unknown.",
+          "Private experimental code may differ.",
+          "No patient harm or misconduct is inferred."
+        ]
+      },
+      "error_type_label": "Filtración de datos en la evaluación",
+      "included_in_citation_reach": true
+    },
+    {
       "id": "XM10",
       "title": "Stereographic Spherical Sliced Wasserstein Distances",
       "error_type": "theory",
@@ -10489,9 +10546,9 @@
   "citation_reach": {
     "groups": {
       "validation-leakage": {
-        "papers": 29,
-        "with_count": 29,
-        "citations": 3773
+        "papers": 30,
+        "with_count": 30,
+        "citations": 3791
       },
       "theory": {
         "papers": 81,
@@ -10529,10 +10586,10 @@
         "citations": 607
       }
     },
-    "included_papers": 207,
+    "included_papers": 208,
     "excluded_rectified_papers": 1,
-    "papers_with_count": 198,
-    "citations": 11065,
+    "papers_with_count": 199,
+    "citations": 11083,
     "sources": [
       "Crossref",
       "OpenAIRE",
