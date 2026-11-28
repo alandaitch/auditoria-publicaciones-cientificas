@@ -2,9 +2,9 @@
   "map_activity": {
     "counts": {
       "waiting": 1,
-      "review": 1,
+      "review": 3,
       "checked": 75,
-      "open": 49923
+      "open": 49921
     },
     "result_counts": {
       "matched": 23,
@@ -14,12 +14,13 @@
     },
     "open_reasons": {
       "unresolved": 5,
-      "to_check": 49919,
-      "verification": 1
+      "to_check": 49917,
+      "verification": 3
     },
     "withheld_lists": [],
     "review_reasons": {
-      "matches": 1
+      "matches": 2,
+      "inconclusive": 1
     },
     "observations_by_stage": {
       "checked": 51,

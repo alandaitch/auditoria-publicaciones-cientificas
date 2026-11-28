@@ -13,7 +13,7 @@ Can AI identify testable errors in peer-reviewed papers? This experiment checks 
 
 ## Coverage
 
-There are **194 public findings**. Another **125** are awaiting publication after verified contact. We wait ten full days from each verified initial inquiry, even when nobody replies. Pending inquiries (**0**) and unconfirmed sends (**1**) are shown only as aggregate counts.
+There are **206 public findings**. Another **113** are awaiting publication after verified contact. We wait ten full days from each verified initial inquiry, even when nobody replies. Pending inquiries (**0**) and unconfirmed sends (**1**) are shown only as aggregate counts.
 
 Each record gives the paper’s claim, the observation, what could change and its limitations. Review priority determines processing order. The citation table counts bibliography links to the included papers. One paper enters one primary issue category. Different papers may share citing works. The table does not establish whether later studies used the questioned result.
 
@@ -26,12 +26,12 @@ Each record gives the paper’s claim, the observation, what could change and it
 
 Contact status summarizes the exchange without publishing private correspondence. An acknowledged limitation concerns the specific observation. An announced correction still requires verification. A verified code patch confirms a change to that code. Author silence leaves the scientific question open.
 
-### Scientific status on 2026-11-27
+### Scientific status on 2026-11-28
 
-- Open observation · 190
-- Technical feedback · 1
+- Open observation · 200
+- Technical feedback · 2
 - Correction announced · 1
-- Change verified · 1
+- Change verified · 2
 - Audit rectified · 1
 
 Paper selection is targeted. The register cannot estimate the prevalence of errors in the scientific literature. Synthetic controls test a method; the reported checks specify whether the original data were reproduced. To request a correction, [open a public issue](https://github.com/alandaitch/lets-fix-science/issues) with the record ID and supporting public evidence. Keep personal information, patient data and private correspondence out of issues.

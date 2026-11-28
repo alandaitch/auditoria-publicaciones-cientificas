@@ -1,11 +1,11 @@
 {
-  "snapshot_utc": "2026-11-27T23:42:57.073511+00:00",
-  "exported_utc": "2026-11-27T23:42:57.591391+00:00",
-  "count": 194,
+  "snapshot_utc": "2026-11-28T23:25:53.230199+00:00",
+  "exported_utc": "2026-11-28T23:25:54.680138+00:00",
+  "count": 206,
   "total_audited": 320,
   "pending_initial_sends": 0,
   "uncertain_initial_sends": 1,
-  "sent_awaiting_ten_days": 125,
+  "sent_awaiting_ten_days": 113,
   "method_note": "Independent AI-assisted audit. Observations are bounded and not editorial rulings.",
   "cases": [
     {
@@ -9859,6 +9859,500 @@
       "included_in_citation_reach": true
     },
     {
+      "id": "L200037",
+      "title": "SpaCEy links spatial tissue patterns to clinical outcomes using explainable graph neural networks",
+      "error_type": "data-handling",
+      "journal": "Nature Communications",
+      "publication_date": "2026-09-26",
+      "doi": "10.1038/s41467-026-77924-z",
+      "source_url": "https://www.nature.com/articles/s41467-026-77924-z",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "Las estructuras espaciales del tejido predicen supervivencia de pacientes.",
+      "observation": "TissueDataset codifica muerte como 0, pero CoxPHLoss y C-index reciben ese indicador como evento observado.",
+      "consequence": "La evaluación puede medir el orden de censuras en lugar del orden de muertes.",
+      "citation_count": 4,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7214423451",
+      "citations_as_of": "2026-11-25",
+      "location": "dataset.py89–92,122; trainer_tester.py315,385,537,649; loss.py8–24; Methods Eq3.",
+      "evidence": [
+        "Dataset convierte death/alive/death→0/1/0.",
+        "CoxPHLoss recibe vector sin complementarlo.",
+        "Trainer usa censura como evento en entrenamiento y evaluación.",
+        "Control original: pérdida1.31326 frente.203803; C-index0 frente1 con eventos correctos.",
+        "Revisión independiente de train completo confirma cambio de objetivo.",
+        "Methods y respuestaR1.12 requieren eventos observados; sin objeción equivalente localizada."
+      ],
+      "limits": [
+        "El parser general propone MSE por defecto; auditamos la opción Cox descrita en Methods.",
+        "Los archivos procesados históricos podrían contener indicadores corregidos externamente.",
+        "No reconstruí esos tensores históricos ni checkpoints editoriales.",
+        "No recalculé las cifras clínicas de JacksonFischer o METABRIC.",
+        "El ejemplo demuestra cambio de objetivo y gradientes; no cuantifica inflación clínica.",
+        "La clasificación de progresión pulmonar y las curvas Kaplan–Meier quedan fuera de esta objeción.",
+        "No afirmo que desaparezca la mejora comparativa del modelo."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {},
+      "error_type_label": "Procesamiento de datos y etiquetas",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "B200038",
+      "title": "A deep joint-learning proteomics model for diagnosis of six conditions associated with dementia",
+      "error_type": "dependent-samples",
+      "journal": "Nature Medicine",
+      "publication_date": "2026-03-31",
+      "doi": "10.1038/s41591-026-04303-y",
+      "source_url": "https://www.nature.com/articles/s41591-026-04303-y",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "El modelo proteómico supera a sus comparadores en la clasificación de enfermedades.",
+      "observation": "La inferencia de superioridad en Figura 5a aplica pruebas t a 1000 accuracies bootstrap. Eso trata precisión MonteCarlo como incertidumbre entre pacientes. Las pruebas descritas no calibran superioridad diagnóstica poblacional.",
+      "consequence": "La figura necesita un contraste entre pacientes para sustentar superioridad diagnóstica.",
+      "citation_count": 12,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7144197494",
+      "citations_as_of": "2026-11-25",
+      "location": "Métodos: Análisis estadístico, pruebas t en 1000 exactituds de las botas; Resultados: información de diagnóstico aditivo; Figure5a; Diff_Diagnosis_plot.py19–97.",
+      "evidence": [
+        "Methods aplica t-tests a1000 accuracies bootstrap de los mismos pacientes.",
+        "Bajo igualdad poblacional prefijada, clase0 rechaza470/500=.94 al nivel.05.",
+        "Comparación por pacientes rechaza23/500=.046; intervalo bootstrap de diferencia excluye0 en25/500.",
+        "Bonferroni24 todavía rechaza452/500 para esa clase.",
+        "Original y vectorización coinciden exactamente; raíz reejecuta ambas series de1000 remuestras.",
+        "Dos revisores independientes intentan refutar y confirman el estimando equivocado."
+      ],
+      "limits": [
+        "Datos clínicos individuales completos no reconstruidos.",
+        "No se atribuyen tasas de error sintéticas a la cohorte clínica.",
+        "No se cuestionan los corrected-resample t-tests de otras figuras.",
+        "El código público genera remuestras; la prueba t específica está descrita en Methods.",
+        "Puede existir implementación adicional no publicada que modifique esa prueba.",
+        "No se garantiza prioridad mundial de este hallazgo."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "location": "Methods: Statistical analysis, t-tests on1000 bootstrap accuracies; Results: additive diagnosis information; Figure5a; Diff_Diagnosis_plot.py19–97."
+      },
+      "error_type_label": "Observaciones dependientes tratadas como independientes",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L200038",
+      "title": "Multi-omics integration predicts the incidence of 17 diseases in the UK Biobank",
+      "error_type": "validation-leakage",
+      "journal": "Nature Communications",
+      "publication_date": "2026-05-09",
+      "doi": "10.1038/s41467-026-73017-z",
+      "source_url": "https://www.nature.com/articles/s41467-026-73017-z",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "Agregar datos ómicos mejora la predicción de incidencia en diecisiete enfermedades.",
+      "observation": "El Cox final aumentado se reajusta sobre todos los outcomes antes de medir concordancia.",
+      "consequence": "La ganancia de concordancia calculada después del reajuste requiere validarse en participantes independientes.",
+      "citation_count": 7,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7160710454",
+      "citations_as_of": "2026-11-25",
+      "location": "model_fitting_plot.R87–111; Resultados; Capción de la Figura 2.",
+      "evidence": [
+        "El baseline se ajusta fuera de cada fold y evalúa sobre ese fold.",
+        "Los scores ómicos sí se obtienen fuera del fold.",
+        "El segundo Cox aumentado se reajusta sobre toda la cohorte.",
+        "summary(fit)$concordance evalúa el mismo conjunto usado para ajustar coeficientes.",
+        "El protocolo presenta ambos resultados como concordancias de validación cruzada.",
+        "Scores ómicos0: CV.52439695 frente aparente.55056903.",
+        "IndependienteN300: CV idénticos.46304448, aparente.56004065."
+      ],
+      "limits": [
+        "No reconstruí datos UKB individuales ni concordancias clínicas publicadas.",
+        "No cuantifico el sesgo real ni afirmo ausencia de beneficio clínico.",
+        "La simulación demuestra desigualdad de evaluadores para idénticas clases de modelos.",
+        "Un reajuste final puede entrenar un modelo; su concordancia aparente no valida generalización.",
+        "La objeción pública sobre p-valores dependientes entre repeticiones queda excluida."
+      ],
+      "response_status": "Respuesta técnica recibida",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "location": "model_fitting_plot.R87–111; Results; Figure2 caption."
+      },
+      "error_type_label": "Filtración de datos en la evaluación",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "B200039",
+      "title": "MOTOR: A Time-to-Event Foundation Model For Structured Medical Records",
+      "error_type": "metrics",
+      "journal": "International Conference on Learning Representations (ICLR 2024)",
+      "publication_date": "2024",
+      "doi": "",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/b36554b97da741b1c48c9de05c73993e-Abstract-Conference.html",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "El estadístico de concordancia mide la capacidad del modelo para ordenar riesgos clínicos.",
+      "observation": "El C-statistic nativo desempata riesgos idénticos mediante índices de fila. El resultado cambia al reordenar los mismos pacientes y predicciones.",
+      "consequence": "La puntuación puede cambiar sin modificar ninguna predicción, únicamente reordenando pacientes empatados.",
+      "citation_count": 160,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4315588764",
+      "citations_as_of": "2026-11-25",
+      "location": [
+        "femr/native/survival_metrics.cc: order_remaining_by_hazard ordena pares(hazard,index).",
+        "La resolución suma rangos sin medio crédito para riesgos empatados.",
+        "evaluation/eval_models.py: get_metrics y generate_table('rank') llaman compute_c_statistic.",
+        "README: paso 8 prescribe ese evaluador para reproducir experimentos.",
+        "Appendix H, Eq.(3): Ctd es promedio ponderado de AUROC por tiempo."
+      ],
+      "evidence": [
+        "La ordenación de pares(hazard,index) resuelve empates con índice de fila.",
+        "Mismos cuatro registros conriesgo constante producen C0 y1; referenciaoficial.5.",
+        "Conunpar empatado,24permutaciones dan5/6–1 frente referencia11/12.",
+        "Cox públicosexo/ECOG:68test,6riesgos sinredondeo;100órdenes dan.61028–.66479.",
+        "Referencia independiente.631461 permaneceinvariante; datosajenosalbenchmark.",
+        "READMEpaso8 ygenerate_table rank conectan funciónalestadístico principal."
+      ],
+      "limits": [
+        "Sin predicciones originales de los benchmarks privados ni MIMIC.",
+        "No se estima inflación o reducción concreta del rendimiento publicado.",
+        "Control NCCTG clínico público y separado; no representa los datos originales.",
+        "La fila ordenada por tiempo sólo ilustra invariancia requerida.",
+        "Los informes públicos de OpenReview no fueron accesibles: API 403 y CAPTCHA.",
+        "No se garantiza prioridad mundial del hallazgo."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {},
+      "error_type_label": "Métricas y medición",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "M200053",
+      "title": "Large-scale external validation and meta-analysis of gene methylation biomarkers in tumor tissue for colorectal cancer prognosis",
+      "error_type": "validation-leakage",
+      "journal": "EBioMedicine 105:105223",
+      "publication_date": "2024-06-24",
+      "doi": "10.1016/j.ebiom.2024.105223",
+      "source_url": "https://doi.org/10.1016/j.ebiom.2024.105223",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "Los puntos de corte de metilación validan biomarcadores pronósticos externos en cáncer colorrectal.",
+      "observation": "Optimiza cortes con desenlaces externos y aplica pruebas Cox ingenuas posteriores.",
+      "consequence": "Seleccionar el corte con desenlaces externos puede convertir asociaciones fortuitas en validaciones aparentes.",
+      "citation_count": 9,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4399974061",
+      "citations_as_of": "2026-11-25",
+      "location": "Métodos, validación externa. Script 3.Unicox_samplesize.R, líneas 39–63; script 4.Multicox.R, líneas 18–22.",
+      "evidence": [
+        "Cortes optimizados por desenlace en cohorte externa.",
+        "Cox posterior usa mismos sujetos y p nominal sin ajuste selectivo.",
+        "Validación inicial exige p y dirección concordante.",
+        "500cohortes nulas:254/500 rechazos;127/500 con dirección positiva prefijada.",
+        "Mediana:21/500 y10/500.",
+        "Independiente100cohortes:48/100 y25/100; mediana7/100 y4/100.",
+        "18 reciben apoyo por sensibilidades; no se declaran44 falsos."
+      ],
+      "limits": [
+        "No se refutan individualmente los 44 biomarcadores o paneles.",
+        "El artículo informa 18 con sensibilidades mediana o continua favorables.",
+        "No se reconstruyeron datos DACHS restringidos.",
+        "No se corrigieron valores p clínicos ni metaanálisis.",
+        "El mecanismo general es conocido; la objeción se refiere a este paper."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "location": "Methods, External validation. Script 3.Unicox_samplesize.R, líneas 39–63; script 4.Multicox.R, líneas 18–22."
+      },
+      "error_type_label": "Filtración de datos en la evaluación",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300001",
+      "title": "A foundational model encodes deep phenotyping data and enables diverse downstream applications",
+      "error_type": "validation-leakage",
+      "journal": "npj Digital Medicine",
+      "publication_date": "2026-05-14",
+      "doi": "10.1038/s41746-026-02736-w",
+      "source_url": "https://www.nature.com/articles/s41746-026-02736-w",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "El modelo fundacional permite clasificar enfermedades en los participantes utilizados para validar sus representaciones.",
+      "observation": "El encoder recibe objetivos de enfermedad de participantes luego usados para validar clasificadores de enfermedad.",
+      "consequence": "La generalización requiere personas cuya enfermedad no haya servido para entrenar el codificador.",
+      "citation_count": 1,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7161179161",
+      "citations_as_of": "2026-11-25",
+      "location": "Resultados, párrafos 5 y 17; Métodos, preentrenamiento ukbFound; pre-train.py y trait_tokenizer.py.",
+      "evidence": [
+        "Preentrenamiento declarado sobre 502.118 participantes con datos de enfermedad.",
+        "Enfermedades confirmadas forzadas como objetivos MLM.",
+        "Clasificador entrenado con 50.000 y validado con 452.118 restantes.",
+        "El procedimiento publicado superpone todas las validaciones con preentrenamiento.",
+        "El código público asegura al menos 401.816 validaciones usadas con gradientes.",
+        "La contrarrevisión independiente intentó refutar y mantuvo severidad Media."
+      ],
+      "limits": [
+        "No reconstruimos AUCs restringidas ni cuantificamos inflación.",
+        "No cuestionamos el análisis prospectivo de enfermedad incidente.",
+        "No afirmamos fraude, daño clínico ni prioridad mundial."
+      ],
+      "response_status": "Entrega demorada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "location": "Results, paragraphs 5 and 17; Methods, ukbFound pretraining; public pre-train.py and trait_tokenizer.py."
+      },
+      "error_type_label": "Filtración de datos en la evaluación",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300002",
+      "title": "An interpretable transformer network for the retinal disease classification using optical coherence tomography",
+      "error_type": "metrics",
+      "journal": "Scientific Reports",
+      "publication_date": "2023-03-03",
+      "doi": "10.1038/s41598-023-30853-z",
+      "source_url": "https://www.nature.com/articles/s41598-023-30853-z",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "Las tablas atribuyen al clasificador retiniano el F1 y la precisión publicados.",
+      "observation": "Las tablas presentan la especificidad publicada de LLCT como F1 o precisión.",
+      "consequence": "La especificidad elevada no establece esos valores de F1 ni de precisión positiva.",
+      "citation_count": 149,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4323038853",
+      "citations_as_of": "2026-11-25",
+      "location": "Tabla 1, filas LLCT; Tabla 2, fila LLCT; sección Resultados en cada categoría.",
+      "evidence": [
+        "El F1 publicado para Drusen y Normal supera precisión y recall.",
+        "Los cuatro F1 LLCT coinciden exactamente con especificidades publicadas.",
+        "El promedio 0,9923 coincide con la especificidad media.",
+        "La Tabla 2 usa 0,992 como precisión, aunque corresponde a especificidad.",
+        "El 0,9844 resulta de combinar recall con esa especificidad.",
+        "La contrarrevisión independiente descartó redondeo y otras convenciones F1."
+      ],
+      "limits": [
+        "La corrección no cambia el orden comparativo final.",
+        "No cuestionamos las métricas propias del método propuesto.",
+        "No afirmamos daño clínico, fraude ni prioridad mundial."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "location": "Tabla 1, filas LLCT; Tabla 2, fila LLCT; sección Results on each category."
+      },
+      "error_type_label": "Métricas y medición",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300003",
+      "title": "AI framework for multidisease detection via retinal imaging",
+      "error_type": "implementation",
+      "journal": "Nature Medicine",
+      "publication_date": "2026-04-28",
+      "doi": "10.1038/s41591-026-04359-w",
+      "source_url": "https://www.nature.com/articles/s41591-026-04359-w",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "La combinación ponderada de clasificadores sustenta los resultados de detección retiniana multienfermedad.",
+      "observation": "El evaluador público usa máximo logit, aunque el artículo documenta weighted soft voting.",
+      "consequence": "La reproducción pública evalúa otra regla de decisión que puede cambiar qué enfermedad se predice.",
+      "citation_count": 25,
+      "citation_source": "Crossref",
+      "citation_url": "https://api.crossref.org/works/10.1038/s41591-026-04359-w",
+      "citations_as_of": "2026-11-25",
+      "location": "Resultados; Métodos; Figura de datos ampliada 1; model/RetiPioneer.py, líneas 59–71.",
+      "evidence": [
+        "Las ramas producen logits, no probabilidades.",
+        "Entrenamiento usa suma ponderada con softmax y temperatura 0,1.",
+        "Evaluación devuelve directamente el máximo logit.",
+        "Ignite llama model.eval() antes del paso de evaluación.",
+        "El artículo documenta weighted soft voting en tres ubicaciones.",
+        "La contrarrevisión confirmó no equivalencia y posible inversión de ranking."
+      ],
+      "limits": [
+        "Un surrogate smooth-max deliberado resulta plausible.",
+        "No reconstruimos resultados ni demostramos inflación.",
+        "No establecemos el agregador del servidor prospectivo.",
+        "No afirmamos daño clínico, fraude ni prioridad mundial."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "location": "Results; Methods; Extended Data Figure 1; model/RetiPioneer.py, líneas 59–71."
+      },
+      "error_type_label": "Implementación de código y algoritmos",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300004",
+      "title": "Employing deep learning and transfer learning for accurate brain tumor detection",
+      "error_type": "reporting",
+      "journal": "Scientific Reports",
+      "publication_date": "2024-03-27",
+      "doi": "10.1038/s41598-024-57970-7",
+      "source_url": "https://www.nature.com/articles/s41598-024-57970-7",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "La comparación por F1 favorece los clasificadores de tumores cerebrales presentados.",
+      "observation": "La Tabla 7 informa valores F1 incompatibles con precisión y sensibilidad.",
+      "consequence": "La clasificación por rendimiento requiere conciliar F1 con precisión y sensibilidad en la tabla.",
+      "citation_count": 343,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4393247259",
+      "citations_as_of": "2026-11-25",
+      "location": "Tabla 7, desempeño de prueba en cinco folds.",
+      "evidence": [
+        "El artículo define F1 como media armónica de precisión y sensibilidad.",
+        "Nueve filas son incompatibles bajo métricas agrupadas y redondeo.",
+        "Ocho permanecen incompatibles bajo promedio igual de cinco folds.",
+        "Seis permanecen incompatibles bajo mezclas coherentes con pesos iguales.",
+        "La contrarrevisión construyó un contraejemplo para una fila y estrechó la afirmación."
+      ],
+      "limits": [
+        "No disponemos de predicciones crudas ni métricas por fold.",
+        "Una regla de agregación no documentada podría explicar algunas filas.",
+        "No inferimos cambios en exactitud ni desempeño clínico.",
+        "No afirmamos fraude, daño ni prioridad mundial."
+      ],
+      "response_status": "Entrega fallida; sin evaluación científica",
+      "public_journal_correction": "No verificada",
+      "original_wording": {},
+      "error_type_label": "Inconsistencias en cifras o muestras publicadas",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300005",
+      "title": "AI hybrid survival assessment for advanced heart failure patients with renal dysfunction",
+      "error_type": "validation-leakage",
+      "journal": "Nature Communications",
+      "publication_date": "2024-08-08",
+      "doi": "10.1038/s41467-024-50415-9",
+      "source_url": "https://www.nature.com/articles/s41467-024-50415-9",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "La cohorte de replicación valida el modelo de supervivencia para insuficiencia cardíaca avanzada.",
+      "observation": "Los desenlaces de Replication influyeron en seleccionar variables y esquema antes del corte.",
+      "consequence": "El rendimiento necesita medirse en una cohorte ajena a la elección final de variables.",
+      "citation_count": 35,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4401424168",
+      "citations_as_of": "2026-11-25",
+      "location": "Methods, AIHFLevel construction; Peer Review File; código histórico oficial.",
+      "evidence": [
+        "CRCCD completo aportó desenlaces para seleccionar 46 variables.",
+        "Los 132 esquemas se compararon sobre CRCCD completo.",
+        "El corte 498/214 aparece después de seleccionar el esquema.",
+        "La respuesta de autores confirma esa secuencia.",
+        "El código histórico usa el objeto completo durante la selección.",
+        "La contrarrevisión independiente rechazó explicaciones alternativas."
+      ],
+      "limits": [
+        "BIDMC permaneció externo y no resulta invalidado.",
+        "La simulación demuestra el mecanismo, no el sesgo real.",
+        "No disponemos de datos individuales CRCCD.",
+        "No afirmamos daño clínico, fraude ni prioridad mundial."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {},
+      "error_type_label": "Filtración de datos en la evaluación",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300006",
+      "title": "Learning co-plane attention across MRI sequences for diagnosing twelve types of knee abnormalities",
+      "error_type": "implementation",
+      "journal": "Nature Communications",
+      "publication_date": "2024-09-02",
+      "doi": "10.1038/s41467-024-51888-4",
+      "source_url": "https://www.nature.com/articles/s41467-024-51888-4",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "Los mapas Grad-CAM++ explican la decisión final del modelo que combina secuencias de resonancia.",
+      "observation": "El modelo liberado no permite Grad-CAM++ desde la predicción final descrita.",
+      "consequence": "Los mapas disponibles no permiten localizar qué regiones determinaron la decisión final liberada.",
+      "citation_count": 31,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4402129884",
+      "citations_as_of": "2026-11-25",
+      "location": "Métodos; Figura 4; model.py, __descovery__; val_with_save.py, show_CAM.",
+      "evidence": [
+        "torch.no_grad separa las tres predicciones antes de la fusión final.",
+        "El gradiente final no alcanza ramas en la reproducción exacta.",
+        "Eliminar solamente no_grad restaura esos gradientes sin cambiar el forward.",
+        "El ejemplo oficial selecciona la salida axial, no la final.",
+        "El ejemplo instancia EigenCAM, aunque el artículo también informa Grad-CAM++.",
+        "El artículo declara backwarding desde la predicción final."
+      ],
+      "limits": [
+        "EigenCAM queda fuera porque no requiere gradientes de clase.",
+        "Mapas por rama constituyen una explicación alternativa plausible.",
+        "No reconstruimos los mapas publicados con datos médicos.",
+        "No inferimos impacto diagnóstico ni clínico."
+      ],
+      "response_status": "Actualización de código verificada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "location": "Methods; Figure 4; model.py, __discovery__; val_with_save.py, show_CAM."
+      },
+      "error_type_label": "Implementación de código y algoritmos",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300007",
+      "title": "In-depth insights into Alzheimer’s disease by using explainable machine learning approach",
+      "error_type": "validation-leakage",
+      "journal": "Scientific Reports",
+      "publication_date": "2022-04-20",
+      "doi": "10.1038/s41598-022-10202-2",
+      "source_url": "https://www.nature.com/articles/s41598-022-10202-2",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "El clasificador estima la detección de Alzheimer en el conjunto de prueba reservado.",
+      "observation": "El test 70/30 fue balanceado con SMOTE y submuestreo antes de evaluar.",
+      "consequence": "El rendimiento ante pacientes con la prevalencia original requiere reevaluación sin balancear el test.",
+      "citation_count": 87,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4224257823",
+      "citations_as_of": "2026-11-25",
+      "location": "Métodos, distribución de objetivos infravalorados; Figuras 5 y 9; Cuadros 3, 4 y 7.",
+      "evidence": [
+        "El artículo declara muestreo separado sobre entrenamiento y prueba.",
+        "Tabla 2 suma 9.592 observaciones originales reducidas.",
+        "Figura 9 suma 3.927 filas frente a 2.878 originales posibles.",
+        "La matriz reproduce precisión, precisión, especificidad y F1 publicados.",
+        "La prueba contiene más filas SMC que todo el cohort original.",
+        "La contrarrevisión independiente sostuvo severidad Media."
+      ],
+      "limits": [
+        "No demostramos contaminación entre entrenamiento y prueba.",
+        "No recalculamos métricas sobre pacientes originales.",
+        "No inferimos dirección del cambio ni impacto clínico.",
+        "No declaramos inválidos los valores SHAP individuales."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "location": "Methods, Imbalanced targets distribution; Figures 5 and 9; Tables 3, 4 and 7.",
+        "evidence": [
+          "El artículo declara muestreo separado sobre entrenamiento y prueba.",
+          "Tabla 2 suma 9.592 observaciones originales reducidas.",
+          "Figura 9 suma 3.927 filas frente a 2.878 originales posibles.",
+          "La matriz reproduce accuracy, precision, specificity y F1 publicados.",
+          "La prueba contiene más filas SMC que todo el cohort original.",
+          "La contrarrevisión independiente sostuvo severidad Media."
+        ]
+      },
+      "error_type_label": "Filtración de datos en la evaluación",
+      "included_in_citation_reach": true
+    },
+    {
       "id": "XM10",
       "title": "Stereographic Spherical Sliced Wasserstein Distances",
       "error_type": "theory",
@@ -9917,9 +10411,9 @@
   "citation_reach": {
     "groups": {
       "validation-leakage": {
-        "papers": 24,
-        "with_count": 24,
-        "citations": 3634
+        "papers": 29,
+        "with_count": 29,
+        "citations": 3773
       },
       "theory": {
         "papers": 81,
@@ -9927,9 +10421,9 @@
         "citations": 566
       },
       "reporting": {
-        "papers": 9,
-        "with_count": 9,
-        "citations": 528
+        "papers": 10,
+        "with_count": 10,
+        "citations": 871
       },
       "statistical-inference": {
         "papers": 22,
@@ -9937,31 +10431,32 @@
         "citations": 755
       },
       "data-handling": {
-        "papers": 8,
-        "with_count": 8,
-        "citations": 726
+        "papers": 9,
+        "with_count": 9,
+        "citations": 730
       },
       "implementation": {
-        "papers": 25,
-        "with_count": 25,
-        "citations": 1697
+        "papers": 27,
+        "with_count": 27,
+        "citations": 1753
       },
       "metrics": {
-        "papers": 11,
-        "with_count": 10,
-        "citations": 1653
+        "papers": 13,
+        "with_count": 12,
+        "citations": 1962
       },
       "dependent-samples": {
-        "papers": 13,
-        "with_count": 13,
-        "citations": 504
+        "papers": 14,
+        "with_count": 14,
+        "citations": 516
       }
     },
-    "included_papers": 193,
+    "included_papers": 205,
     "excluded_rectified_papers": 1,
-    "papers_with_count": 184,
-    "citations": 10063,
+    "papers_with_count": 196,
+    "citations": 10926,
     "sources": [
+      "Crossref",
       "OpenAIRE",
       "OpenAlex",
       "Semantic Scholar"
