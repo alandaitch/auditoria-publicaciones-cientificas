@@ -1,11 +1,11 @@
 {
-  "snapshot_utc": "2026-11-28T23:41:19.030144+00:00",
-  "exported_utc": "2026-11-28T23:41:19.690073+00:00",
-  "count": 209,
+  "snapshot_utc": "2026-11-28T23:44:06.268862+00:00",
+  "exported_utc": "2026-11-28T23:44:07.439324+00:00",
+  "count": 210,
   "total_audited": 320,
   "pending_initial_sends": 0,
   "uncertain_initial_sends": 1,
-  "sent_awaiting_ten_days": 110,
+  "sent_awaiting_ten_days": 109,
   "method_note": "Independent AI-assisted audit. Observations are bounded and not editorial rulings.",
   "cases": [
     {
@@ -8833,6 +8833,47 @@
       "included_in_citation_reach": true
     },
     {
+      "id": "R200016",
+      "title": "Prognostic and predictive value of a pathomics signature in gastric cancer",
+      "error_type": "statistical-inference",
+      "journal": "Nature Communications",
+      "publication_date": "2022-11-12",
+      "doi": "10.1038/s41467-022-34703-w",
+      "source_url": "https://www.nature.com/articles/s41467-022-34703-w",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "A gastric pathology signature identifies subgroups with different treatment benefits.",
+      "observation": "Published interaction P values conflict with the public source data and displayed subgroup estimates.",
+      "consequence": "Five recalculated interaction p-values exceed 0.05. Two full-cohort interactions remain significant.",
+      "citation_count": 186,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4309046841",
+      "citations_as_of": "2026-11-25",
+      "location": "Table 3; Supplementary Table 10; predictive-value Results; Statistical analysis.",
+      "evidence": [
+        "Source data reproduce displayed subgroup hazard ratios.",
+        "Independent Cox implementations agree on all ten interaction tests.",
+        "Five interaction P values exceed 0.05.",
+        "Breslow and likelihood-ratio checks preserve the discrepancy.",
+        "The tables explicitly describe high-low PSGC levels."
+      ],
+      "limits": [
+        "Patient-linked continuous PSGC and chemotherapy are unavailable.",
+        "Two whole-cohort interactions remain significant.",
+        "The prognostic model is not generally refuted.",
+        "Chemotherapy exposure was observational.",
+        "No clinical harm or misconduct is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "La firma de patología gástrica distingue subgrupos con diferente beneficio asociado al tratamiento.",
+        "consequence": "Cinco interacciones recalculadas superan 0,05. Dos interacciones de cohorte completa conservan significación."
+      },
+      "error_type_label": "Statistical tests and uncertainty",
+      "included_in_citation_reach": true
+    },
+    {
       "id": "M200037",
       "title": "Sliced Wasserstein Regression",
       "error_type": "theory",
@@ -12986,9 +13027,9 @@
         "citations": 919
       },
       "statistical-inference": {
-        "papers": 22,
-        "with_count": 22,
-        "citations": 755
+        "papers": 23,
+        "with_count": 23,
+        "citations": 941
       },
       "data-handling": {
         "papers": 9,
@@ -13011,10 +13052,10 @@
         "citations": 607
       }
     },
-    "included_papers": 208,
+    "included_papers": 209,
     "excluded_rectified_papers": 1,
-    "papers_with_count": 199,
-    "citations": 11083,
+    "papers_with_count": 200,
+    "citations": 11269,
     "sources": [
       "Crossref",
       "OpenAIRE",
