@@ -2,25 +2,24 @@
   "map_activity": {
     "counts": {
       "waiting": 1,
-      "review": 3,
-      "checked": 75,
-      "open": 49921
+      "review": 1,
+      "checked": 76,
+      "open": 49922
     },
     "result_counts": {
-      "matched": 23,
+      "matched": 24,
       "observation": 51,
       "waiting": 1,
-      "open": 49925
+      "open": 49924
     },
     "open_reasons": {
-      "unresolved": 5,
+      "unresolved": 6,
       "to_check": 49917,
-      "verification": 3
+      "verification": 1
     },
     "withheld_lists": [],
     "review_reasons": {
-      "matches": 2,
-      "inconclusive": 1
+      "matches": 1
     },
     "observations_by_stage": {
       "checked": 51,
@@ -35,9 +34,9 @@
   "date": "2026-11-27",
   "source_url": "https://api.openalex.org/works?filter=to_publication_date%3A2025-12-31%2Ctype%3Aarticle%7Creview%2Cis_retracted%3Afalse%2Cprimary_location.source.type%3Ajournal%7Cconference&sort=cited_by_count%3Adesc",
   "progress": {
-    "checked": 76,
+    "checked": 77,
     "prior_checked": 54,
-    "private_only": 70,
+    "private_only": 71,
     "independently_verified": 0
   },
   "citation_total": 192125824,
