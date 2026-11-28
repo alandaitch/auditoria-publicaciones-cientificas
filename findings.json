@@ -1,6 +1,6 @@
 {
-  "snapshot_utc": "2026-11-28T23:44:06.268862+00:00",
-  "exported_utc": "2026-11-28T23:44:07.439324+00:00",
+  "snapshot_utc": "2026-11-28T23:44:46.844768+00:00",
+  "exported_utc": "2026-11-28T23:44:47.512927+00:00",
   "count": 210,
   "total_audited": 320,
   "pending_initial_sends": 0,
@@ -12018,7 +12018,7 @@
         "A bidirectional after variable could be deliberate for reconstruction.",
         "That interpretation requires that it be distinguished from the self-egressive prediction that has been promised."
       ],
-      "response_status": "No scientific response recorded",
+      "response_status": "Review planned",
       "public_journal_correction": "Unverified",
       "original_wording": {
         "study_claim": "El reloj biológico estima la edad usando la historia clínica disponible en cada visita.",
