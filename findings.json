@@ -1,11 +1,11 @@
 {
-  "snapshot_utc": "2026-11-28T23:44:46.844768+00:00",
-  "exported_utc": "2026-11-28T23:44:47.512927+00:00",
-  "count": 210,
+  "snapshot_utc": "2026-11-29T23:25:58.919395+00:00",
+  "exported_utc": "2026-11-29T23:26:00.336664+00:00",
+  "count": 222,
   "total_audited": 320,
   "pending_initial_sends": 0,
   "uncertain_initial_sends": 1,
-  "sent_awaiting_ten_days": 109,
+  "sent_awaiting_ten_days": 97,
   "method_note": "Independent AI-assisted audit. Observations are bounded and not editorial rulings.",
   "cases": [
     {
@@ -12968,6 +12968,494 @@
       "included_in_citation_reach": true
     },
     {
+      "id": "L300012",
+      "title": "AI-guided CAR designs and targeted pathway modulation to enhance multi-antigen CAR T cell durability and overcome antigen escape",
+      "error_type": "reporting",
+      "journal": "Nature Communications",
+      "publication_date": "2026-01-17",
+      "doi": "10.1038/s41467-025-68272-5",
+      "source_url": "https://www.nature.com/articles/s41467-025-68272-5",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The study reports a monospecific relapse rate of 55.7%.",
+      "observation": "The reported 55.7% monospecific relapse rate is incompatible with every documented denominator.",
+      "consequence": "Estimating the relapse rate requires identifying which cases entered its denominator.",
+      "citation_count": 31,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7124547421",
+      "citations_as_of": "2026-11-25",
+      "location": "Results, Figure 1a, Methods, Supplementary Data 1, and public author response.",
+      "evidence": [
+        "The workbook totals 147 and 513 relapse cases.",
+        "It totals 964 observed non-relapse cases.",
+        "The resulting rate is 40.64%, not 55.7%.",
+        "Alternative documented denominators do not reproduce 55.7%.",
+        "The separate 42.11% calculation reproduces exactly.",
+        "Independent root counterreview sustained Medium severity."
+      ],
+      "limits": [
+        "Original cohorts were not individually reextracted.",
+        "Undeclared weighting cannot be fully excluded.",
+        "Downstream experiments are not directly invalidated.",
+        "No clinical harm or misconduct is inferred."
+      ],
+      "response_status": "Review planned",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "El estudio informa una tasa de recaída monoespecífica del 55,7 %.",
+        "consequence": "La magnitud de la recaída requiere identificar los casos incluidos en ese denominador."
+      },
+      "error_type_label": "Inconsistent reported results or samples",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300011",
+      "title": "Large language models streamline automated machine learning for clinical studies",
+      "error_type": "statistical-inference",
+      "journal": "Nature Communications",
+      "publication_date": "2024-02-21",
+      "doi": "10.1038/s41467-024-45879-8",
+      "source_url": "https://www.nature.com/articles/s41467-024-45879-8",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The p-values distinguish performance improvements from language-assisted machine learning.",
+      "observation": "The released bootstrap p-value function resamples around the observed effect instead of a null distribution.",
+      "consequence": "The implemented test can provide the wrong reference for a claim of superiority.",
+      "citation_count": 153,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4392016947",
+      "citations_as_of": "2026-11-25",
+      "location": "Abstract, Methods, Table 3, and statistics_LLMmed.py lines 48-63 and 134-138.",
+      "evidence": [
+        "The released function does not impose a null distribution.",
+        "Its resampled differences remain centered near the observed difference.",
+        "Identical predictions yield p=0.",
+        "Maximally different predictions yield p=1.",
+        "Real endocrinology results converge near 0.5 under this algorithm.",
+        "FDR is applied separately to scalar values.",
+        "Independent counterreview sustained Medium severity."
+      ],
+      "limits": [
+        "Table 3 is not explicitly bound to the released function.",
+        "An unreleased valid method may exist.",
+        "Only one cohort was independently reconstructed.",
+        "No clinical harm or misconduct is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Los valores p del procedimiento distinguen mejoras del aprendizaje automático asistido por lenguaje.",
+        "consequence": "El contraste programado puede producir una referencia incorrecta para afirmar superioridad."
+      },
+      "error_type_label": "Statistical tests and uncertainty",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300013",
+      "title": "Deep Learning Prediction of Childhood Myopia Progression Using Fundus Image and Refraction Data",
+      "error_type": "metrics",
+      "journal": "JAMA Network Open",
+      "publication_date": "2026-01-26",
+      "doi": "10.1001/jamanetworkopen.2025.53543",
+      "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2844227",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The sensitivity column reports how many children developing high myopia were detected.",
+      "observation": "The high-myopia sensitivity column reports accuracy or weighted recall instead of clinical sensitivity.",
+      "consequence": "That column cannot establish how many high-myopia cases would be missed.",
+      "citation_count": 18,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7125690677",
+      "citations_as_of": "2026-11-25",
+      "location": "Main Table and Supplement 1, eFigure 5, pages 8-9.",
+      "evidence": [
+        "The supplement explicitly labels true rows and predicted columns.",
+        "Four matrix-derived sensitivities range from 0.111 to 0.412.",
+        "The corresponding table values range from 0.957 to 0.986.",
+        "Published sensitivity reproduces accuracy or weighted recall.",
+        "Published specificity reproduces positive-class precision.",
+        "Independent root counterreview sustained Medium severity."
+      ],
+      "limits": [
+        "Raw predictions were unavailable.",
+        "AUC and MAE were not independently reproduced.",
+        "Different thresholds may improve sensitivity.",
+        "No clinical harm or misconduct is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "La columna de sensibilidad indica cuántos niños que desarrollan miopía alta fueron detectados.",
+        "consequence": "Esa columna no permite estimar cuántos casos de miopía alta pasarían inadvertidos."
+      },
+      "error_type_label": "Metrics and measurement",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300014",
+      "title": "Interpretable machine learning for the prediction of death risk in patients with acute diquat poisoning",
+      "error_type": "reporting",
+      "journal": "Scientific Reports",
+      "publication_date": "2024-07-12",
+      "doi": "10.1038/s41598-024-67257-6",
+      "source_url": "https://www.nature.com/articles/s41598-024-67257-6",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The table compares model discrimination and clinical utility on a common split.",
+      "observation": "Table 2 combines a wrong SVM AUC with decision-curve values from another data split.",
+      "consequence": "SVM performance and clinical utility need verification in the same patients.",
+      "citation_count": 18,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4400590373",
+      "citations_as_of": "2026-11-25",
+      "location": "Abstract, Methods, Results, Table 2, and released DCA and metric notebooks.",
+      "evidence": [
+        "The SVM point estimate lies outside its reported interval.",
+        "Other paper sections and official code reproduce AUC 0.96.",
+        "Methods states an 80:20 split.",
+        "All four DCA values reproduce from a 70:30 split.",
+        "The released treat-all formula omits threshold odds.",
+        "Independent counterreview sustained Medium severity."
+      ],
+      "limits": [
+        "Current reruns use a newer scikit-learn version.",
+        "The random-forest ranking remains reproduced.",
+        "No external validation is claimed.",
+        "No clinical harm or misconduct is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "La tabla compara discriminación y utilidad clínica de los modelos en una misma partición.",
+        "consequence": "El rendimiento del SVM y su utilidad clínica requieren verificarse sobre los mismos pacientes."
+      },
+      "error_type_label": "Inconsistent reported results or samples",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300015",
+      "title": "Machine Learning Achieves Pathologist-Level Coeliac Disease Diagnosis",
+      "error_type": "dependent-samples",
+      "journal": "NEJM AI",
+      "publication_date": "2025-03-27",
+      "doi": "10.1056/AIoa2400738",
+      "source_url": "https://ai.nejm.org/doi/full/10.1056/AIoa2400738",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The algorithm achieves diagnostic agreement equivalent to that of pathologists for celiac disease.",
+      "observation": "Welch attacks dependent pairwise agreements as independent and non-significance as equivalent.",
+      "consequence": "Clinical equivalence within a specified margin remains unresolved.",
+      "citation_count": 29,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4408886791",
+      "citations_as_of": "2026-11-25",
+      "location": "Abstract, Concordance Study, Methods, Discussion, Figure 4, and Supplementary Table S4.",
+      "evidence": [
+        "All ten pairwise agreements reuse the same cases.",
+        "Every pathologist contributes to both comparison groups.",
+        "Welch does not model this dependence.",
+        "No equivalence margin was prespecified.",
+        "A five-point post hoc TOST does not establish equivalence.",
+        "Independent counterreview sustained Medium severity."
+      ],
+      "limits": [
+        "A valid case-level test remains nonsignificant.",
+        "The observed mean difference is small.",
+        "Only four pathologists were sampled.",
+        "External 644-scan metrics remain unaffected."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "El algoritmo alcanza concordancia diagnóstica equivalente a la de patólogos para enfermedad celíaca.",
+        "observation": "Welch treats dependent pairwise agreements as independent and non-significance as equivalence.",
+        "consequence": "La comparación publicada deja abierta la equivalencia clínica dentro de un margen definido."
+      },
+      "error_type_label": "Dependent observations treated as independent",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300016",
+      "title": "Isthmin-2 is a first-trimester predictor of preeclampsia and fetal growth restriction",
+      "error_type": "validation-leakage",
+      "journal": "Nature Medicine",
+      "publication_date": "2026-09-01",
+      "doi": "10.1038/s41591-026-04573-6",
+      "source_url": "https://www.nature.com/articles/s41591-026-04573-6",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "External evaluation identifies the best early preeclampsia predictor.",
+      "observation": "The external cohort participates in final model selection and contradicts the reported strict winner.",
+      "consequence": "First place depends on model selection and requires confirmation in another cohort.",
+      "citation_count": 1,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7204875128",
+      "citations_as_of": "2026-11-25",
+      "location": "Results, multivariable-model Methods, official QMD, and frozen Quarto output.",
+      "evidence": [
+        "POPS2 evaluates twenty named models.",
+        "POPS2 evaluates ten LASSO model sizes.",
+        "The reported winner is selected using POPS2 performance.",
+        "Three proteins achieve AUC 0.741327.",
+        "Four proteins achieve AUC 0.739819.",
+        "Independent counterreview sustained Medium severity."
+      ],
+      "limits": [
+        "Patient-level predictions are unavailable.",
+        "Selection optimism remains unquantified.",
+        "The AUC difference is small.",
+        "Univariate and mechanistic results remain unaffected."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "La evaluación externa identifica el mejor modelo de predicción temprana de preeclampsia.",
+        "consequence": "El primer puesto depende de la selección y requiere comprobarse en otra cohorte."
+      },
+      "error_type_label": "Data leakage in model evaluation",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300017",
+      "title": "Use of AI in Identification of Sexually Transmitted Infections and Anogenital Dermatoses: A Systematic Review and Meta-Analysis",
+      "error_type": "metrics",
+      "journal": "JAMA Network Open",
+      "publication_date": "2025-10-03",
+      "doi": "10.1001/jamanetworkopen.2025.33512",
+      "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2839600",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The paper compares detection of sexually transmitted infections using F1 scores.",
+      "observation": "Three F1 values inherit a reproducible PPV-specificity substitution from one source.",
+      "consequence": "Correcting the substitution of specificity for precision can change three comparisons.",
+      "citation_count": 15,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4414786585",
+      "citations_as_of": "2026-11-25",
+      "location": "Table 1 rows for syphilis, penile cancer, and balanitis.",
+      "evidence": [
+        "The source matrices reproduce all component metrics.",
+        "Correct F1 values are 0.889, 0.836, and 0.921.",
+        "The review reports 0.95, 0.93, and 0.98.",
+        "Every source F1 matches harmonic PPV-specificity.",
+        "Common multiclass averages do not explain the values.",
+        "Independent counterreview sustained Medium severity."
+      ],
+      "limits": [
+        "The review appears to copy the source values.",
+        "Pooled sensitivity and specificity remain unaffected.",
+        "No clinical harm or general invalidation is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "El estudio compara la detección de infecciones de transmisión sexual mediante valores F1.",
+        "consequence": "Corregir la sustitución de precisión por especificidad puede alterar tres comparaciones entre métodos."
+      },
+      "error_type_label": "Metrics and measurement",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300018",
+      "title": "Data-driven prioritization of high-risk individuals for weight loss interventions",
+      "error_type": "implementation",
+      "journal": "Nature Medicine",
+      "publication_date": "2026-04-30",
+      "doi": "10.1038/s41591-026-04353-2",
+      "source_url": "https://www.nature.com/articles/s41591-026-04353-2",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The distributed score prioritizes high-risk people using clinical variables.",
+      "observation": "The released OBSCORE scorer retains a character column before matrix multiplication.",
+      "consequence": "The released program needs a corrected input matrix before it can produce individual scores.",
+      "citation_count": 11,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7159684730",
+      "citations_as_of": "2026-11-25",
+      "location": "Official 05_external_data/01_standardize_compute_score.R scoring script.",
+      "evidence": [
+        "The textual Variable column remains after row-name assignment.",
+        "as.matrix therefore produces a character coefficient matrix.",
+        "Base R matrix multiplication rejects character operands.",
+        "The script passes that frame directly into the scorer.",
+        "The defect predates acceptance and remains unchanged.",
+        "Independent counterreview sustained low-Medium severity."
+      ],
+      "limits": [
+        "No published numerical result was shown wrong.",
+        "The repository calls its scripts illustrative.",
+        "The confirmed repair is one line."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "La puntuación distribuida permite priorizar personas de alto riesgo a partir de variables clínicas.",
+        "consequence": "El programa publicado requiere corregir la matriz antes de producir puntuaciones individuales."
+      },
+      "error_type_label": "Code and algorithm implementation",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300019",
+      "title": "External validation of an artificial intelligence model using clinical variables, including ICD-10 codes, for predicting in-hospital mortality among trauma patients: a multicenter retrospective cohort study",
+      "error_type": "metrics",
+      "journal": "Scientific Reports",
+      "publication_date": "2025-01-07",
+      "doi": "10.1038/s41598-025-85420-5",
+      "source_url": "https://www.nature.com/articles/s41598-025-85420-5",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "External validation reports a very high positive predictive value for mortality after trauma.",
+      "observation": "Support-weighted precision is interpreted as mortality positive predictive value.",
+      "consequence": "In the low-severity group, only six of 163 positive alerts correspond to deaths.",
+      "citation_count": 22,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4406136337",
+      "citations_as_of": "2026-11-25",
+      "location": "Table 2 and the low-ISS precision interpretation in Results and Discussion.",
+      "evidence": [
+        "The low-ISS counts uniquely imply TP=6 and FP=157.",
+        "Mortality positive predictive value is 0.0368.",
+        "Support-weighted precision is 0.99046.",
+        "Table 2 reports 0.9905.",
+        "Table 3 independently confirms six TP and nine FN.",
+        "Independent counterreview sustained Medium severity."
+      ],
+      "limits": [
+        "Weighted precision itself is valid when labeled.",
+        "AUROC and balanced accuracy remain unaffected.",
+        "No clinical harm or general invalidation is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "La validación externa informa un valor predictivo positivo muy alto para mortalidad tras traumatismos.",
+        "consequence": "En el estrato de baja gravedad, sólo seis de 163 alertas corresponden a muertes."
+      },
+      "error_type_label": "Metrics and measurement",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300020",
+      "title": "A machine learning-based approach for individualized prediction of short-term outcomes after anterior cervical corpectomy",
+      "error_type": "implementation",
+      "journal": "Asian Spine Journal",
+      "publication_date": "2024-08-08",
+      "doi": "10.31616/asj.2024.0048",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11366553/",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The comparison evaluates TabPFN in held-out patients after aggregating the data splits.",
+      "observation": "The released code cannot reproduce the stated TabPFN evaluation and fold aggregation.",
+      "consequence": "The released material cannot verify that advantage on the described test set.",
+      "citation_count": 4,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4401432156",
+      "citations_as_of": "2026-11-25",
+      "location": "Methods, GitHub repository, and Hugging Face application source.",
+      "evidence": [
+        "GitHub has one 2022 commit and no TabPFN code.",
+        "Hugging Face contains TabPFN and five folds.",
+        "Its fold test partition is used for calibration.",
+        "It creates no separate published holdout partition.",
+        "It retains only the final fold's model.",
+        "It does not aggregate holdout predictions."
+      ],
+      "limits": [
+        "No reported metric was numerically disproved.",
+        "Private analysis code may match the article.",
+        "The current runtime failure is excluded."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "La comparación publicada evalúa TabPFN sobre pacientes reservados tras agregar las particiones.",
+        "consequence": "El material liberado no permite verificar esa ventaja en el conjunto de prueba descrito."
+      },
+      "error_type_label": "Code and algorithm implementation",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300021",
+      "title": "Mapping neurophysiological and molecular profiles of heterogeneity and homogeneity in schizophrenia-bipolar disorder",
+      "error_type": "validation-leakage",
+      "journal": "Science Advances",
+      "publication_date": "2025-11-14",
+      "doi": "10.1126/sciadv.adz0389",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12617522/",
+      "area": "Unclassified",
+      "severity": "High",
+      "study_claim": "The derived neurophysiological profiles distinguish diagnoses in cross-validation.",
+      "observation": "The published classifier constructs predictors through diagnosis-specific COBE decomposition before cross-validation.",
+      "consequence": "Discrimination needs testing without using the patient's diagnosis to construct the predictors.",
+      "citation_count": 7,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4416222433",
+      "citations_as_of": "2026-11-25",
+      "location": "Study overview, FC decomposition by COBE, classification methods, and replication analyses.",
+      "evidence": [
+        "The article forms COBE blocks within each true diagnostic group.",
+        "Shared FC weights from those decompositions become SVM features.",
+        "Only F-score ranking is explicitly nested within training folds.",
+        "No diagnosis-independent transform for unlabeled test patients is specified.",
+        "The replication repeats diagnosis-specific COBE processing.",
+        "Independent adversarial review sustained High severity."
+      ],
+      "limits": [
+        "The hidden classification implementation could differ from the reported method.",
+        "No corrected diagnosis-independent accuracy can be calculated.",
+        "Other analyses remain outside this finding."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Los perfiles neurofisiológicos derivados permiten clasificar diagnósticos mediante validación cruzada.",
+        "consequence": "La discriminación requiere comprobarse sin conocer el diagnóstico al construir las variables del paciente."
+      },
+      "error_type_label": "Data leakage in model evaluation",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300022",
+      "title": "Leveraging explainable artificial intelligence for early prediction of bloodstream infections using historical electronic health records",
+      "error_type": "metrics",
+      "journal": "PLOS Digital Health",
+      "publication_date": "2024-11-14",
+      "doi": "10.1371/journal.pdig.0000506",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11563427/",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The published average precision compares dynamic and static models.",
+      "observation": "DKN and CapMatch report macro average precision while static models report positive-class average precision.",
+      "consequence": "The advantage can change when both groups use the same metric for the same class.",
+      "citation_count": 10,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4404376698",
+      "citations_as_of": "2026-11-25",
+      "location": "Table 3, Table 4, and the released sequential and static evaluation functions.",
+      "evidence": [
+        "DKN and CapMatch pass two-column targets to average_precision_score.",
+        "The default macro average includes positive and negative classes.",
+        "Static models pass one-dimensional positive-class probabilities.",
+        "Table 3 compares these outputs under one AUPRC label.",
+        "A synthetic witness reproduces all seven rounded CapMatch metrics.",
+        "Independent counterreview sustained Medium severity."
+      ],
+      "limits": [
+        "Corrected clinical AUPRC values cannot be calculated.",
+        "The synthetic witness is not patient-level reconstruction.",
+        "AUROC and broader findings remain outside this objection."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "La precisión promedio publicada permite comparar los modelos dinámicos con los modelos estáticos.",
+        "consequence": "La ventaja puede cambiar al calcular la misma métrica para la misma clase."
+      },
+      "error_type_label": "Metrics and measurement",
+      "included_in_citation_reach": true
+    },
+    {
       "id": "XM10",
       "title": "Stereographic Spherical Sliced Wasserstein Distances",
       "error_type": "theory",
@@ -13012,9 +13500,9 @@
   "citation_reach": {
     "groups": {
       "validation-leakage": {
-        "papers": 30,
-        "with_count": 30,
-        "citations": 3791
+        "papers": 32,
+        "with_count": 32,
+        "citations": 3799
       },
       "theory": {
         "papers": 81,
@@ -13022,14 +13510,14 @@
         "citations": 566
       },
       "reporting": {
-        "papers": 11,
-        "with_count": 11,
-        "citations": 919
+        "papers": 13,
+        "with_count": 13,
+        "citations": 968
       },
       "statistical-inference": {
-        "papers": 23,
-        "with_count": 23,
-        "citations": 941
+        "papers": 24,
+        "with_count": 24,
+        "citations": 1094
       },
       "data-handling": {
         "papers": 9,
@@ -13037,25 +13525,25 @@
         "citations": 730
       },
       "implementation": {
-        "papers": 27,
-        "with_count": 27,
-        "citations": 1753
+        "papers": 29,
+        "with_count": 29,
+        "citations": 1768
       },
       "metrics": {
-        "papers": 13,
-        "with_count": 12,
-        "citations": 1962
+        "papers": 17,
+        "with_count": 16,
+        "citations": 2027
       },
       "dependent-samples": {
-        "papers": 15,
-        "with_count": 15,
-        "citations": 607
+        "papers": 16,
+        "with_count": 16,
+        "citations": 636
       }
     },
-    "included_papers": 209,
+    "included_papers": 221,
     "excluded_rectified_papers": 1,
-    "papers_with_count": 200,
-    "citations": 11269,
+    "papers_with_count": 212,
+    "citations": 11588,
     "sources": [
       "Crossref",
       "OpenAIRE",
