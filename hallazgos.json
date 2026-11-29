@@ -1,11 +1,11 @@
 {
-  "snapshot_utc": "2026-11-29T23:31:20.122025+00:00",
-  "exported_utc": "2026-11-29T23:31:20.814420+00:00",
-  "count": 223,
+  "snapshot_utc": "2026-11-29T23:36:25.678200+00:00",
+  "exported_utc": "2026-11-29T23:36:26.354542+00:00",
+  "count": 224,
   "total_audited": 320,
   "pending_initial_sends": 0,
   "uncertain_initial_sends": 1,
-  "sent_awaiting_ten_days": 96,
+  "sent_awaiting_ten_days": 95,
   "method_note": "Independent AI-assisted audit. Observations are bounded and not editorial rulings.",
   "cases": [
     {
@@ -11246,6 +11246,61 @@
       "included_in_citation_reach": true
     },
     {
+      "id": "L300024",
+      "title": "Development of a Deep Learning Model for Retinal Hemorrhage Detection on Head Computed Tomography in Young Children",
+      "error_type": "validation-leakage",
+      "journal": "JAMA Network Open",
+      "publication_date": "2023-06-22",
+      "doi": "10.1001/jamanetworkopen.2023.19420",
+      "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2806474",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "Las imágenes tomográficas de los ojos permiten detectar hemorragia retiniana en la prueba interna.",
+      "observation": "La evaluación interna aleatoriza globos emparejados en lugar de agrupar por paciente.",
+      "consequence": "El rendimiento en pacientes nuevos requiere impedir que sus dos ojos queden repartidos entre particiones.",
+      "citation_count": 12,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4381597448",
+      "citations_as_of": "2026-11-25",
+      "location": "Métodos, Análisis estadístico; resultados de los ensayos internos; Suplemento eTable 2.",
+      "evidence": [
+        "La eligibilidad retenía ambos globos para 301 pacientes.",
+        "Los Métodos aleatorizan explícitamente globos individuales.",
+        "Ambos globos surgen de la misma serie inicial de TC axial.",
+        "Los recuentos publicados producen 92.69% de concordancia de etiquetas contralaterales.",
+        "Combinatoria exacta implican alrededor de 96.84 de 121 globos de prueba comparten pacientes con datos de desarrollo.",
+        "Contrarrevisión independiente sostenida Severidad media."
+      ],
+      "limits": [
+        "Las asignaciones de pacientes reales no están disponibles.",
+        "No se puede reconstruir una AUC agrupada por pacientes.",
+        "La dirección y la magnitud de la inflación siguen siendo desconocidas.",
+        "El modelo todavía puede detectar una señal genuina."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "observation": "The internal evaluation randomizes paired globes instead of grouping by patient.",
+        "location": "Methods, Statistical Analysis; internal test results; Supplement eTable 2.",
+        "evidence": [
+          "Eligibility retained both globes for 301 patients.",
+          "The Methods explicitly randomize individual globes.",
+          "Both globes arise from the same initial axial CT series.",
+          "Published counts yield 92.69% contralateral label concordance.",
+          "Exact combinatorics imply about 96.84 of 121 test globes share patients with development data.",
+          "Independent counterreview sustained Medium severity."
+        ],
+        "limits": [
+          "Actual patient assignments are unavailable.",
+          "A patient-grouped AUC cannot be reconstructed.",
+          "Inflation direction and magnitude remain unknown.",
+          "The model may still detect genuine signal."
+        ]
+      },
+      "error_type_label": "Filtración de datos en la evaluación",
+      "included_in_citation_reach": true
+    },
+    {
       "id": "XM10",
       "title": "Stereographic Spherical Sliced Wasserstein Distances",
       "error_type": "theory",
@@ -11304,9 +11359,9 @@
   "citation_reach": {
     "groups": {
       "validation-leakage": {
-        "papers": 33,
-        "with_count": 33,
-        "citations": 3827
+        "papers": 34,
+        "with_count": 34,
+        "citations": 3839
       },
       "theory": {
         "papers": 81,
@@ -11344,10 +11399,10 @@
         "citations": 636
       }
     },
-    "included_papers": 222,
+    "included_papers": 223,
     "excluded_rectified_papers": 1,
-    "papers_with_count": 213,
-    "citations": 11616,
+    "papers_with_count": 214,
+    "citations": 11628,
     "sources": [
       "Crossref",
       "OpenAIRE",
