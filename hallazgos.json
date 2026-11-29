@@ -1,11 +1,11 @@
 {
-  "snapshot_utc": "2026-11-29T23:25:58.919395+00:00",
-  "exported_utc": "2026-11-29T23:26:00.336664+00:00",
-  "count": 222,
+  "snapshot_utc": "2026-11-29T23:31:20.122025+00:00",
+  "exported_utc": "2026-11-29T23:31:20.814420+00:00",
+  "count": 223,
   "total_audited": 320,
   "pending_initial_sends": 0,
   "uncertain_initial_sends": 1,
-  "sent_awaiting_ten_days": 97,
+  "sent_awaiting_ten_days": 96,
   "method_note": "Independent AI-assisted audit. Observations are bounded and not editorial rulings.",
   "cases": [
     {
@@ -11191,6 +11191,61 @@
       "included_in_citation_reach": true
     },
     {
+      "id": "L300023",
+      "title": "Benchmarking of Machine Learning classifiers on plasma proteomic for COVID-19 severity prediction through interpretable artificial intelligence",
+      "error_type": "validation-leakage",
+      "journal": "Artificial Intelligence in Medicine",
+      "publication_date": "2023-01-18",
+      "doi": "10.1016/j.artmed.2023.102490",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9846931/",
+      "area": "Sin clasificar",
+      "severity": "Alta",
+      "study_claim": "La segunda tarea compara clasificadores de aprendizaje automático en una cohorte externa.",
+      "observation": "La tarea 2 informa de las métricas de búsqueda de cuadrícula de cohortes fuente como rendimiento de cohorte externo.",
+      "consequence": "Las cifras de búsqueda interna no demuestran rendimiento al cambiar de cohorte.",
+      "citation_count": 28,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4317214139",
+      "citations_as_of": "2026-11-25",
+      "location": "Resultado de la tarea 2, el cuaderno de pre-submisión publicado, y la narrativa de rendimiento de cohorte cruzado.",
+      "evidence": [
+        "Sólo gs.score utiliza X_test y y_test dentro de Algo_search.",
+        "Las otras cuatro métricas se derivan de la fuente-cohort cv_results_.",
+        "El código promedio todos los candidatos hiperparamétricos en lugar del mejor estimador.",
+        "Tres bloques SVC entrenados por fuentes siguen siendo idénticos en diferentes cohortes de destino.",
+        "Los valores narrativos del papel coinciden con los valores de fuente-grid.",
+        "Contrarrevisión independiente sostenida Alta gravedad."
+      ],
+      "limits": [
+        "Las métricas externas correctas no se pueden calcular a partir de artefactos disponibles.",
+        "La precisión externa es genuina.",
+        "No se puede excluir un análisis paralelo privado.",
+        "Tareas 1, Tareas 3, y la evaluación de Mayo permanecen fuera de esta objeción."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "observation": "Task 2 reports source-cohort grid-search metrics as external-cohort performance.",
+        "location": "Task 2 results, the released pre-submission notebook, and the cross-cohort performance narrative.",
+        "evidence": [
+          "Only gs.score uses X_test and y_test inside Algo_search.",
+          "The other four metrics derive from source-cohort cv_results_.",
+          "The code averages all hyperparameter candidates rather than the best estimator.",
+          "Three source-trained SVC blocks remain identical across distinct target cohorts.",
+          "The paper's narrative values match those source-grid values.",
+          "Independent counterreview sustained High severity."
+        ],
+        "limits": [
+          "Correct external metrics cannot be calculated from available artifacts.",
+          "External accuracy is genuine.",
+          "A private parallel analysis cannot be excluded.",
+          "Task 1, Task 3, and the Mayo evaluation remain outside this objection."
+        ]
+      },
+      "error_type_label": "Filtración de datos en la evaluación",
+      "included_in_citation_reach": true
+    },
+    {
       "id": "XM10",
       "title": "Stereographic Spherical Sliced Wasserstein Distances",
       "error_type": "theory",
@@ -11249,9 +11304,9 @@
   "citation_reach": {
     "groups": {
       "validation-leakage": {
-        "papers": 32,
-        "with_count": 32,
-        "citations": 3799
+        "papers": 33,
+        "with_count": 33,
+        "citations": 3827
       },
       "theory": {
         "papers": 81,
@@ -11289,10 +11344,10 @@
         "citations": 636
       }
     },
-    "included_papers": 221,
+    "included_papers": 222,
     "excluded_rectified_papers": 1,
-    "papers_with_count": 212,
-    "citations": 11588,
+    "papers_with_count": 213,
+    "citations": 11616,
     "sources": [
       "Crossref",
       "OpenAIRE",
