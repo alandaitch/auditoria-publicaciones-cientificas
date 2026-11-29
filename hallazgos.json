@@ -1,11 +1,11 @@
 {
-  "snapshot_utc": "2026-11-29T23:36:25.678200+00:00",
-  "exported_utc": "2026-11-29T23:36:26.354542+00:00",
-  "count": 224,
+  "snapshot_utc": "2026-11-29T23:41:46.711939+00:00",
+  "exported_utc": "2026-11-29T23:41:47.344323+00:00",
+  "count": 225,
   "total_audited": 320,
   "pending_initial_sends": 0,
   "uncertain_initial_sends": 1,
-  "sent_awaiting_ten_days": 95,
+  "sent_awaiting_ten_days": 94,
   "method_note": "Independent AI-assisted audit. Observations are bounded and not editorial rulings.",
   "cases": [
     {
@@ -11301,6 +11301,61 @@
       "included_in_citation_reach": true
     },
     {
+      "id": "L300025",
+      "title": "Metabolomic profiles predict individual multidisease outcomes",
+      "error_type": "validation-leakage",
+      "journal": "Nature Medicine",
+      "publication_date": "2022-09-22",
+      "doi": "10.1038/s41591-022-01980-3",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671812/",
+      "area": "Sin clasificar",
+      "severity": "Alta",
+      "study_claim": "Los perfiles metabólicos predicen desenlaces futuros de múltiples enfermedades en personas reservadas.",
+      "observation": "El oleoducto oficial utiliza los resultados futuros mantenidos, imputando valores predictores sostenidos.",
+      "consequence": "La evaluación prospectiva debe imputar variables sin utilizar el desenlace que intenta anticipar.",
+      "citation_count": 473,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4296691261",
+      "citations_as_of": "2026-11-25",
+      "location": "Oleoducto oficial de preprocesamiento, descripción de los métodos de imputación y evaluación interna de 22 veces.",
+      "evidence": [
+        "El oleoducto oficial fusiona futuras columnas de punto final antes de la imputación.",
+        "Todas las columnas de evento y tiempo de evento entran en el esquema de cada variable que falta.",
+        "Las filas completas retenidas entran impute_new_data antes de que los objetivos sean eliminados.",
+        "Las versiones históricas compatibles de los ratones consumen esos predictores de esquema.",
+        "La perturbación independiente de los resultados cambió 50 de 50 imputaciones.",
+        "Contrarrevisión independiente sostenida Alta gravedad."
+      ],
+      "limits": [
+        "Clean UK Biobank C-indices no pueden ser reconstruidos de datos públicos.",
+        "Los controles establecen un mecanismo, no una inflación publicada.",
+        "Las filas sin los predictores modelados desaparecidos no son afectadas.",
+        "El proceso de preparación de cohortes externos sigue estando fuera de este hallazgo."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "observation": "The official pipeline uses held-out future outcomes while imputing held-out predictor values.",
+        "location": "Official preprocessing pipeline, Methods imputation description, and 22-fold internal evaluation.",
+        "evidence": [
+          "The official pipeline merges future endpoint columns before imputation.",
+          "All event and event-time columns enter each missing variable's schema.",
+          "Complete held-out rows enter impute_new_data before targets are removed.",
+          "Historical compatible miceforest versions consume those schema predictors.",
+          "Independent outcome-only perturbation changed 50 of 50 imputations.",
+          "Independent counterreview sustained High severity."
+        ],
+        "limits": [
+          "Clean UK Biobank C-indices cannot be reconstructed from public data.",
+          "The controls establish mechanism, not published inflation.",
+          "Rows without missing modeled predictors are unaffected.",
+          "External-cohort preprocessing remains outside this finding."
+        ]
+      },
+      "error_type_label": "Filtración de datos en la evaluación",
+      "included_in_citation_reach": true
+    },
+    {
       "id": "XM10",
       "title": "Stereographic Spherical Sliced Wasserstein Distances",
       "error_type": "theory",
@@ -11359,9 +11414,9 @@
   "citation_reach": {
     "groups": {
       "validation-leakage": {
-        "papers": 34,
-        "with_count": 34,
-        "citations": 3839
+        "papers": 35,
+        "with_count": 35,
+        "citations": 4312
       },
       "theory": {
         "papers": 81,
@@ -11399,10 +11454,10 @@
         "citations": 636
       }
     },
-    "included_papers": 223,
+    "included_papers": 224,
     "excluded_rectified_papers": 1,
-    "papers_with_count": 214,
-    "citations": 11628,
+    "papers_with_count": 215,
+    "citations": 12101,
     "sources": [
       "Crossref",
       "OpenAIRE",
