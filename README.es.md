@@ -13,8 +13,8 @@ Enviamos la observación a sus autores. Si aparece evidencia que cambia nuestra 
 
 [Explorá el experimento](https://letsfixscience.com/es.html) · [Preguntas frecuentes](https://letsfixscience.com/es.html#faq)
 
-El sitio muestra **237 observaciones públicas**.
-Otras **82** esperan que pasen diez días completos desde el envío verificado.
+El sitio muestra **238 observaciones públicas**.
+Otras **81** esperan que pasen diez días completos desde el envío verificado.
 Ese plazo corresponde a publicar nuestra ficha. La revista tiene su propio proceso de corrección.
 Las consultas pendientes de envío suman **0**.
 Las consultas cuyo envío falta confirmar suman **1**.
@@ -41,7 +41,7 @@ Las respuestas automáticas, entregas fallidas y contactos cerrados se distingue
 Avance científico de las fichas públicas al **2026-11-30**.
 Cada ficha conserva el detalle del intercambio y su fundamento.
 
-- Observación abierta · 231
+- Observación abierta · 232
 - Aporte técnico · 2
 - Corrección anunciada · 1
 - Cambio verificado · 2

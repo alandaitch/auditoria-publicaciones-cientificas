@@ -1,11 +1,11 @@
 {
-  "snapshot_utc": "2026-11-30T23:25:55.976010+00:00",
-  "exported_utc": "2026-11-30T23:25:57.031871+00:00",
-  "count": 237,
+  "snapshot_utc": "2026-11-30T23:31:22.101154+00:00",
+  "exported_utc": "2026-11-30T23:31:22.868993+00:00",
+  "count": 238,
   "total_audited": 320,
   "pending_initial_sends": 0,
   "uncertain_initial_sends": 1,
-  "sent_awaiting_ten_days": 82,
+  "sent_awaiting_ten_days": 81,
   "method_note": "Independent AI-assisted audit. Observations are bounded and not editorial rulings.",
   "cases": [
     {
@@ -14074,6 +14074,47 @@
       "included_in_citation_reach": true
     },
     {
+      "id": "L300042",
+      "title": "Automated real-world data integration improves cancer outcome prediction",
+      "error_type": "validation-leakage",
+      "journal": "Nature",
+      "publication_date": "2024-11-06",
+      "doi": "10.1038/s41586-024-08167-5",
+      "source_url": "https://www.nature.com/articles/s41586-024-08167-5",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The evaluation establishes prognostic discrimination of the integrated predictor in held-out patients.",
+      "observation": "The linked OncoCast evaluation refits a Cox coefficient using held-out outcomes before reporting CPE.",
+      "consequence": "Refitting a coefficient to those patients' outcomes prevents attributing that concordance to the original predictor.",
+      "citation_count": 245,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4404105438",
+      "citations_as_of": "2026-11-25",
+      "location": "OncoCast.R lines 505-509 and validate_OC.R lines 168-193; Supplementary Table 11 sensitivity analysis.",
+      "evidence": [
+        "The linked code predicts held-out OncoCast scores.",
+        "It fits coxph using the same held-out outcomes.",
+        "CPE then uses those held-out-fitted linear predictors.",
+        "Independent controls confirm possible optimism from this refit.",
+        "The published scalar configuration does not support the earlier grid-selection concern."
+      ],
+      "limits": [
+        "OncoCast is a sensitivity analysis.",
+        "The principal RSF result uses separate code.",
+        "The executed private update is unavailable.",
+        "Paper-specific corrected CPE values cannot be computed.",
+        "No clinical harm or general invalidation is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "La evaluación demuestra discriminación pronóstica del predictor integrado en pacientes reservados.",
+        "consequence": "El coeficiente reajustado con sus desenlaces impide atribuir esa concordancia al predictor original."
+      },
+      "error_type_label": "Data leakage in model evaluation",
+      "included_in_citation_reach": true
+    },
+    {
       "id": "XM10",
       "title": "Stereographic Spherical Sliced Wasserstein Distances",
       "error_type": "theory",
@@ -14118,9 +14159,9 @@
   "citation_reach": {
     "groups": {
       "validation-leakage": {
-        "papers": 39,
-        "with_count": 39,
-        "citations": 5572
+        "papers": 40,
+        "with_count": 40,
+        "citations": 5817
       },
       "theory": {
         "papers": 81,
@@ -14158,10 +14199,10 @@
         "citations": 1983
       }
     },
-    "included_papers": 236,
+    "included_papers": 237,
     "excluded_rectified_papers": 1,
-    "papers_with_count": 227,
-    "citations": 15554,
+    "papers_with_count": 228,
+    "citations": 15799,
     "sources": [
       "Crossref",
       "OpenAIRE",
