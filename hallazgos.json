@@ -1,11 +1,11 @@
 {
-  "snapshot_utc": "2026-11-30T23:36:35.022125+00:00",
-  "exported_utc": "2026-11-30T23:36:35.596930+00:00",
-  "count": 239,
+  "snapshot_utc": "2026-11-30T23:41:43.124436+00:00",
+  "exported_utc": "2026-11-30T23:41:43.686157+00:00",
+  "count": 240,
   "total_audited": 320,
   "pending_initial_sends": 0,
   "uncertain_initial_sends": 1,
-  "sent_awaiting_ten_days": 80,
+  "sent_awaiting_ten_days": 79,
   "method_note": "Independent AI-assisted audit. Observations are bounded and not editorial rulings.",
   "cases": [
     {
@@ -12132,6 +12132,57 @@
       "included_in_citation_reach": true
     },
     {
+      "id": "L300044",
+      "title": "A foundation model for clinician-centered drug repurposing",
+      "error_type": "reporting",
+      "journal": "Nature Medicine",
+      "publication_date": "2024-09-25",
+      "doi": "10.1038/s41591-024-03233-x",
+      "source_url": "https://www.nature.com/articles/s41591-024-03233-x",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "El modelo de reposicionamiento supera a cada comparador en las nueve áreas de indicación.",
+      "observation": "Los resultados liberados contradicen la afirmación del texto principal de que TxGNN superó a todos los usuarios de la comparación en las nueve esferas de indicación.",
+      "consequence": "La superioridad requiere especificar en qué áreas y contra qué comparadores se observa.",
+      "citation_count": 363,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4402827768",
+      "citations_as_of": "2026-11-25",
+      "location": "Principales resultados de la enfermedad párrafo, Figura 3f y Cuadro Suplementario S1.",
+      "evidence": [
+        "BioBERT promedios 0.668787 AUPRC.",
+        "TxGNN promedios 0.641024 AUPRC.",
+        "Cada semilla de TxGNN liberada permanece por debajo de BioBERT.",
+        "El suplemento publicado de forma independiente conserva el mismo orden.",
+        "La contrarrevisión independiente rechazó interpretaciones alternativas compatibles."
+      ],
+      "limits": [
+        "Sólo una de las nueve áreas de indicación cambia de ganador.",
+        "Las nueve comparaciones de contraindicación siguen sin afectar.",
+        "No se infiere invalidez global ni daño clínico."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "observation": "The released results contradict the main-text claim that TxGNN outperformed every comparator across all nine indication areas.",
+        "location": "Main disease-area results paragraph, Figure 3f, and Supplementary Table S1.",
+        "evidence": [
+          "BioBERT averages 0.668787 AUPRC.",
+          "TxGNN averages 0.641024 AUPRC.",
+          "Every released TxGNN seed remains below BioBERT.",
+          "The published supplement independently preserves the same ordering.",
+          "Independent counterreview rejected alternative compatible interpretations."
+        ],
+        "limits": [
+          "Only one of nine indication areas changes winner.",
+          "All nine contraindication comparisons remain unaffected.",
+          "No global invalidity or clinical harm is inferred."
+        ]
+      },
+      "error_type_label": "Inconsistencias en cifras o muestras publicadas",
+      "included_in_citation_reach": true
+    },
+    {
       "id": "XM10",
       "title": "Stereographic Spherical Sliced Wasserstein Distances",
       "error_type": "theory",
@@ -12200,9 +12251,9 @@
         "citations": 566
       },
       "reporting": {
-        "papers": 13,
-        "with_count": 13,
-        "citations": 968
+        "papers": 14,
+        "with_count": 14,
+        "citations": 1331
       },
       "statistical-inference": {
         "papers": 26,
@@ -12230,10 +12281,10 @@
         "citations": 1983
       }
     },
-    "included_papers": 238,
+    "included_papers": 239,
     "excluded_rectified_papers": 1,
-    "papers_with_count": 229,
-    "citations": 16028,
+    "papers_with_count": 230,
+    "citations": 16391,
     "sources": [
       "Crossref",
       "OpenAIRE",
