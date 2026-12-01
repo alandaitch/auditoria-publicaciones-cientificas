@@ -36,7 +36,7 @@
   "progress": {
     "checked": 77,
     "prior_checked": 54,
-    "private_only": 71,
+    "private_only": 70,
     "independently_verified": 0
   },
   "citation_total": 192125824,
@@ -12113,7 +12113,25 @@
     "methodology_url": "https://github.com/alandaitch/lets-fix-science/blob/main/MISSION.md"
   },
   "minimum_citations": 1767,
-  "additional_public_papers": [],
+  "additional_public_papers": [
+    {
+      "id": "W4392947532",
+      "title": "A visual-language foundation model for computational pathology",
+      "url": "https://doi.org/10.1038/s41591-024-02856-4",
+      "doi": "https://doi.org/10.1038/s41591-024-02856-4",
+      "venue": "Nature Medicine",
+      "year": null,
+      "citations": 1787,
+      "cases": [
+        "L300050"
+      ],
+      "records": [],
+      "status": "public",
+      "public_map_stage": "waiting",
+      "public_map_result": "waiting",
+      "rank": 48957
+    }
+  ],
   "legacy_public_papers": [],
   "original_overlap": 899
 }

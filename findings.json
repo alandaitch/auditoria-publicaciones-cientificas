@@ -1,11 +1,11 @@
 {
-  "snapshot_utc": "2026-11-30T23:41:59.227845+00:00",
-  "exported_utc": "2026-11-30T23:41:59.775222+00:00",
-  "count": 240,
+  "snapshot_utc": "2026-12-01T23:26:03.438132+00:00",
+  "exported_utc": "2026-12-01T23:26:04.242713+00:00",
+  "count": 251,
   "total_audited": 320,
   "pending_initial_sends": 0,
   "uncertain_initial_sends": 1,
-  "sent_awaiting_ten_days": 79,
+  "sent_awaiting_ten_days": 68,
   "method_note": "Independent AI-assisted audit. Observations are bounded and not editorial rulings.",
   "cases": [
     {
@@ -14195,6 +14195,457 @@
       "included_in_citation_reach": true
     },
     {
+      "id": "L300045",
+      "title": "Single-cell spatial landscapes of the lung tumour immune microenvironment",
+      "error_type": "validation-leakage",
+      "journal": "Nature",
+      "publication_date": "2023-02-01",
+      "doi": "10.1038/s41586-022-05672-3",
+      "source_url": "https://www.nature.com/articles/s41586-022-05672-3",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The analysis predicts progression of early lung tumors using spatial profiles.",
+      "observation": "The released stage-I notebook oversamples before cross-validation, then removes matching progressor rows from test folds while their copies remain in training.",
+      "consequence": "Evaluation needs to retain patients who progressed and exclude copies shared with training.",
+      "citation_count": 433,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4318831792",
+      "citations_as_of": "2026-11-25",
+      "location": "Figure 4e, Extended Data Figure 10c, Supplementary Table 11, and github_prediction_script_stage1.ipynb.",
+      "evidence": [
+        "Oversampling occurs before five-fold splitting.",
+        "The code removes test embeddings matching training embeddings.",
+        "Random state 42 samples every progressor before splitting.",
+        "The notebook's five fold scores exactly match Supplementary Table 11.",
+        "The published majority baseline describes the unfiltered cohort, not scored rows.",
+        "Independent counterreview reproduced the mechanism and downgraded severity to Medium."
+      ],
+      "limits": [
+        "Exact filtered labels remain unavailable.",
+        "The external validation retains substantial progression signal.",
+        "No broader atlas invalidity or clinical harm is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "El análisis predice progresión del tumor pulmonar temprano mediante perfiles espaciales.",
+        "consequence": "La evaluación debe conservar a quienes progresaron y excluir copias compartidas con entrenamiento."
+      },
+      "error_type_label": "Data leakage in model evaluation",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300046",
+      "title": "Multimodal deep learning for Alzheimer’s disease dementia assessment",
+      "error_type": "validation-leakage",
+      "journal": "Nature Communications",
+      "publication_date": "2022-06-20",
+      "doi": "10.1038/s41467-022-31037-5",
+      "source_url": "https://www.nature.com/articles/s41467-022-31037-5",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The multimodal model evaluates Alzheimer’s prediction in external cohorts.",
+      "observation": "The released non-imaging pipeline recomputes normalization statistics separately on every scored evaluation cohort.",
+      "consequence": "An individual's prediction can change depending on who else is in the evaluation cohort.",
+      "citation_count": 525,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4283156058",
+      "citations_as_of": "2026-11-25",
+      "location": "Non-imaging preprocessing for NACC, OASIS, fusion models, and clinician comparison subsets.",
+      "evidence": [
+        "Evaluation cohorts pass separately through the released preprocessing pipeline.",
+        "Normalization recomputes each supplied frame's mean and sample standard deviation.",
+        "Changing only other patients changes the target patient's standardized value.",
+        "A one-patient batch produces undefined standardized values.",
+        "Twenty released prediction files match the publication commit byte-for-byte.",
+        "Their 24 rounded AUC and AP values reproduce the article.",
+        "Independent counterreview retained Medium with transductive-estimand wording."
+      ],
+      "limits": [
+        "No evaluation outcome labels enter normalization.",
+        "Corrected inductive metrics cannot be calculated.",
+        "Bias direction and magnitude are unknown.",
+        "MRI-only evaluation remains outside scope."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "El modelo multimodal evalúa la predicción de Alzheimer en cohortes externas.",
+        "consequence": "La predicción individual puede cambiar según qué otras personas integren la cohorte evaluada."
+      },
+      "error_type_label": "Data leakage in model evaluation",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300047",
+      "title": "A disease-centric vision-language foundation model for precision oncology in kidney cancer",
+      "error_type": "validation-leakage",
+      "journal": "Nature Communications",
+      "publication_date": "2026-06-08",
+      "doi": "10.1038/s41467-026-74175-w",
+      "source_url": "https://www.nature.com/articles/s41467-026-74175-w",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "External metrics describe clinical performance across centers and diseases.",
+      "observation": "Each external cohort's labels select its own operating threshold before reporting threshold-dependent performance.",
+      "consequence": "Each center still needs evaluation using a prespecified clinical threshold.",
+      "citation_count": 4,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7163879166",
+      "citations_as_of": "2026-11-25",
+      "location": "Methods and Figure 3b malignancy and aggressiveness evaluations.",
+      "evidence": [
+        "Methods optimize a separate Youden threshold on each evaluated cohort.",
+        "The same labels evaluate sensitivity, specificity, and F1.",
+        "Released logits reproduce narrative values after same-cohort optimization.",
+        "Argmax values exactly match Figure 3b source data.",
+        "Narrative and source data disagree for both binary tasks.",
+        "Two independent audits converged on the same mechanism and scope."
+      ],
+      "limits": [
+        "ROC AUC and PR AUC remain unaffected.",
+        "Corrected prospective metrics cannot be calculated.",
+        "The specificity code bug is not attributed to published values.",
+        "No broader model invalidity or clinical harm is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Las métricas externas describen el desempeño clínico en diversos centros y enfermedades.",
+        "consequence": "El desempeño con un umbral clínico prefijado queda por medir en cada centro."
+      },
+      "error_type_label": "Data leakage in model evaluation",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300048",
+      "title": "Artificial intelligence-enabled detection and assessment of Parkinson's disease using nocturnal breathing signals",
+      "error_type": "metrics",
+      "journal": "Nature Medicine",
+      "publication_date": "2022-08-22",
+      "doi": "10.1038/s41591-022-01932-x",
+      "source_url": "https://www.nature.com/articles/s41591-022-01932-x",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "Overnight breathing signals track Parkinson's severity with a correlation of 0.94.",
+      "observation": "The headline severity correlation combines Parkinson patients with controls, conflating diagnosis separation with within-patient severity ordering.",
+      "consequence": "Separating controls from patients reduces the estimated correlation among people who already have Parkinson's disease.",
+      "citation_count": 373,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4299293190",
+      "citations_as_of": "2026-11-25",
+      "location": "Abstract, Figure 3a, and the severity-assessment Methods.",
+      "evidence": [
+        "R=0.94 combines 25 Parkinson patients and 28 controls.",
+        "Missing control outcomes receive control-group means.",
+        "The correlation mixes diagnosis separation and within-patient ordering.",
+        "Independent high-resolution digitization gives patient-only median R=0.626.",
+        "All 240 detector settings remain below R=0.94."
+      ],
+      "limits": [
+        "The all-subject estimand is defensible if labeled.",
+        "The patient-only association remains positive.",
+        "Digitization is approximate.",
+        "Exact source values are unavailable.",
+        "Diagnosis and progression results remain outside scope."
+      ],
+      "response_status": "Delivery failed",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Las señales respiratorias nocturnas siguen la gravedad clínica del Parkinson con correlación 0,94.",
+        "consequence": "Separar controles de pacientes reduce la correlación estimada entre quienes ya tienen Parkinson."
+      },
+      "error_type_label": "Metrics and measurement",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300049",
+      "title": "A generalist vision–language foundation model for diverse biomedical tasks",
+      "error_type": "validation-leakage",
+      "journal": "Nature Medicine",
+      "publication_date": "2024-08-07",
+      "doi": "10.1038/s41591-024-03185-2",
+      "source_url": "https://www.nature.com/articles/s41591-024-03185-2",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The model answers questions about radiology images in the VQA-RAD test.",
+      "observation": "Official VQA-RAD preprocessing adds test answers to the constrained decoding vocabulary used during test inference.",
+      "consequence": "Evaluating truly unseen answers requires excluding held-out answers from the vocabulary.",
+      "citation_count": 704,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4401397240",
+      "citations_as_of": "2026-11-25",
+      "location": "Figure 3a and the official VQA-RAD preprocessing, training, and evaluation pipeline.",
+      "evidence": [
+        "Paper-era preprocessing adds test answers to the shared answer dictionary.",
+        "Test inference uses that dictionary for trie-constrained beam search.",
+        "Forty-one exact answers occur only in test.",
+        "Those answers cover 47 of 451 test rows.",
+        "The training script also selects checkpoints using test each epoch."
+      ],
+      "limits": [
+        "Candidate strings do not reveal question-answer pairings.",
+        "The corrected VQA-RAD accuracy remains unknown.",
+        "The finding does not extend automatically to other experiments.",
+        "No clinical harm, fraud, or misconduct is alleged."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "El modelo responde preguntas sobre imágenes radiológicas en la prueba VQA-RAD.",
+        "consequence": "La precisión para respuestas verdaderamente desconocidas requiere excluir las respuestas reservadas del vocabulario."
+      },
+      "error_type_label": "Data leakage in model evaluation",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300050",
+      "title": "A visual-language foundation model for computational pathology",
+      "error_type": "validation-leakage",
+      "journal": "Nature Medicine",
+      "publication_date": "2024-03-19",
+      "doi": "10.1038/s41591-024-02856-4",
+      "source_url": "https://www.nature.com/articles/s41591-024-02856-4",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "Slide-level metrics quantify generalization of the digital pathology model.",
+      "observation": "Four slide-level metrics select top-K pooling with the same labeled test sets used for final reporting.",
+      "consequence": "Choosing aggregation using those same labels can favor all four final metrics.",
+      "citation_count": 1775,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4392947532",
+      "citations_as_of": "2026-11-25",
+      "location": "Figure 2c, Extended Data Figure 2, and Methods section 'Extending zero-shot transfer to WSIs'.",
+      "evidence": [
+        "The paper evaluates five K values on each labeled test set.",
+        "The Methods report the K maximizing test balanced accuracy or kappa.",
+        "The official notebook applies argmax to test balanced accuracy.",
+        "The stated inference does not describe nested K reselection."
+      ],
+      "limits": [
+        "The K search is disclosed in the paper.",
+        "The comparative ordering probably remains unchanged.",
+        "The exact optimism remains unmeasured.",
+        "The finding concerns four slide-level benchmarks only.",
+        "No clinical harm, fraud, or misconduct is alleged."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Las métricas a nivel de lámina cuantifican generalización del modelo de patología digital.",
+        "consequence": "Elegir la agregación sobre las mismas etiquetas puede favorecer las cuatro métricas finales."
+      },
+      "error_type_label": "Data leakage in model evaluation",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300051",
+      "title": "Expectation effects in working memory training",
+      "error_type": "statistical-inference",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "publication_date": "2022-09-06",
+      "doi": "10.1073/pnas.2209308119",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9477404/",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The multivariate analysis supports effects of expectations during memory training.",
+      "observation": "The paper halves omnibus MANCOVA F p-values and changes the registered delayed-test covariates.",
+      "consequence": "Significance can change when using full F-test p-values and the registered covariates.",
+      "citation_count": 50,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4294795428",
+      "citations_as_of": "2026-11-25",
+      "location": "Abstract, Results section 'The Effect of Expectations and Training', Tables 1–2, and OSF registration 5ve7q.",
+      "evidence": [
+        "Public data reproduce posttest expectation F=1.71365 and ordinary p=0.08752.",
+        "Public data reproduce posttest training F=1.89405 and ordinary p=0.05432.",
+        "Published main-effect p-values equal half the ordinary F upper tail.",
+        "Published interaction p-values use the ordinary upper tail.",
+        "The registered delayed model gives training p=0.39380."
+      ],
+      "limits": [
+        "Several exploratory task-level findings remain.",
+        "The published delayed model remains conventionally significant.",
+        "The registration followed data collection.",
+        "Nonsignificance does not establish no effect.",
+        "No fraud, misconduct, or clinical harm is alleged."
+      ],
+      "response_status": "Delivery failed",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "El análisis multivariado respalda efectos de las expectativas durante el entrenamiento de memoria.",
+        "consequence": "Al usar probabilidades F completas y las covariables registradas puede cambiar la significación."
+      },
+      "error_type_label": "Statistical tests and uncertainty",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300052",
+      "title": "Large-scale analysis of structural brain asymmetries in schizophrenia via the ENIGMA consortium",
+      "error_type": "statistical-inference",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "publication_date": "2023-03-28",
+      "doi": "10.1073/pnas.2213880120",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10083554/",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "Permutations quantify evidence of diagnostic differences in brain asymmetry.",
+      "observation": "The permutation test fixes ComBat data harmonized using the observed diagnosis labels.",
+      "consequence": "The null reference needs to include how harmonized data change when diagnoses are permuted.",
+      "citation_count": 96,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4361220755",
+      "citations_as_of": "2026-11-25",
+      "location": "Methods section 'Mega-Analysis: Multivariate Analysis of Case-Control Asymmetry Differences'.",
+      "evidence": [
+        "ComBat protects diagnosis while estimating harmonization parameters.",
+        "The article then calculates 76 asymmetry indices.",
+        "It next permutes diagnosis labels within dataset and scanner.",
+        "No per-permutation ComBat refit or index recalculation is described.",
+        "A null control shows possible false-positive inflation from this order."
+      ],
+      "limits": [
+        "The Methods imply fixed ComBat but do not prove its implementation.",
+        "The corrected permutation p-value cannot be computed without individual data.",
+        "The simulation uses linear harmonization, not empirical-Bayes ComBat.",
+        "The 45-dataset regional meta-analyses remain outside this objection.",
+        "No disappearance of association, fraud, harm, or misconduct is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Las permutaciones cuantifican la evidencia de diferencias de asimetría cerebral por diagnóstico.",
+        "consequence": "La referencia nula debe incluir cómo cambian los datos armonizados al permutar los diagnósticos."
+      },
+      "error_type_label": "Statistical tests and uncertainty",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300053",
+      "title": "Social anxiety disorder-associated gut microbiota increases social fear",
+      "error_type": "statistical-inference",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "publication_date": "2023-12-26",
+      "doi": "10.1073/pnas.2308706120",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10769841/",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The study reports increased social fear in the behavioral comparison.",
+      "observation": "The reported W(1)=3.239 and P<0.05 are consistent with an author-confirmed one-sided test (p≈0.036); the paper does not explicitly identify the test as one-sided.",
+      "consequence": "The one-sided test explains the published result. Its description in Methods still needs clarification.",
+      "citation_count": 93,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4390222771",
+      "citations_as_of": "2026-11-25",
+      "location": "Primary behavioral Results subsection and Figure 1F caption.",
+      "evidence": [
+        "The paper reports W(1)=3.239 and P<0.05.",
+        "The upper tail of chi-square with one degree of freedom is 0.0719045.",
+        "The corresponding one-sided normal-tail p-value is 0.0359523; the author confirms that this was the intended directional test.",
+        "Official Dataset S01 reproduces W=3.23709 under the described mixed model.",
+        "That reproduction gives a conventional two-sided p-value of 0.07199.",
+        "An exact donor-label permutation gives two-sided p=0.10390."
+      ],
+      "limits": [
+        "The author confirms a prespecified directional hypothesis, treatment fixed effect, and donor random intercept.",
+        "The author confirmed a one-sided p≈0.036 and two-sided p≈0.072; our initial numerical discrepancy is resolved.",
+        "The exact author analysis script remains unavailable.",
+        "The descriptive effect and other biological or behavioral endpoints remain outside this reporting observation.",
+        "No published article correction or clarification has been verified."
+      ],
+      "response_status": "Method clarified",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "El estudio informa un aumento de miedo social en la comparación conductual analizada.",
+        "consequence": "La prueba unilateral explica el resultado publicado. Queda por precisar su descripción metodológica."
+      },
+      "error_type_label": "Statistical tests and uncertainty",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300054",
+      "title": "Behavioral decomposition reveals rich encoding structure employed across neocortex in rats",
+      "error_type": "dependent-samples",
+      "journal": "Nature Communications",
+      "publication_date": "2023-07-04",
+      "doi": "10.1038/s41467-023-39520-3",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10319800/",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The spatial distribution of tuned neurons reveals cortical coding gradients.",
+      "observation": "Figure 4 pools neuron counts across three rats per hemisphere before cell-level chi-square testing.",
+      "consequence": "The pooled gradient describes the combined cells. Consistency across rats requires individual analyses.",
+      "citation_count": 56,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4383067213",
+      "citations_as_of": "2026-11-25",
+      "location": "Figure 4 and Methods section 'Anatomical topography of tuning features'.",
+      "evidence": [
+        "Each hemisphere-specific gradient uses three rats.",
+        "Animal-specific columns are summed into seven spatial bins.",
+        "The pooled tuned-cell proportions are tested against uniformity.",
+        "No animal-clustered inferential test is reported.",
+        "All seven p-values match df=6 despite repeated chi-square(7) labels."
+      ],
+      "limits": [
+        "Per-animal maps visually suggest similar topographies.",
+        "The source workbook lacks numeric per-animal Figure 4 values.",
+        "A corrected hierarchical p-value cannot be calculated.",
+        "Other tuning, decoding, sensory, and connectivity analyses remain outside this objection.",
+        "No fraud, harm, or misconduct is inferred."
+      ],
+      "response_status": "Technical response received",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "La distribución espacial de neuronas sintonizadas revela gradientes de codificación cortical.",
+        "consequence": "El gradiente conjunto describe las células agrupadas. Su consistencia entre ratas requiere análisis individual."
+      },
+      "error_type_label": "Dependent observations treated as independent",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300055",
+      "title": "A whole-slide foundation model for digital pathology from real-world data",
+      "error_type": "statistical-inference",
+      "journal": "Nature",
+      "publication_date": "2024-05-22",
+      "doi": "10.1038/s41586-024-07441-w",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11153137/",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The digital pathology model significantly improves results on 18 of 26 tasks.",
+      "observation": "The abstract counts 18 significant task improvements from 26 unadjusted task-level p-values.",
+      "consequence": "Fewer improvements may retain statistical support when all 26 tests are considered together.",
+      "citation_count": 1568,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4398201291",
+      "citations_as_of": "2026-11-25",
+      "location": "Abstract, main benchmark Results, and Supplementary Table 2.",
+      "evidence": [
+        "Supplementary Table 2 reports one Wilcoxon p-value for each of 26 tasks.",
+        "The abstract aggregates the 18 raw p-values below 0.05.",
+        "No multiplicity adjustment is reported for that aggregate family.",
+        "Benjamini-Hochberg retains 15 tasks from the published rounded values.",
+        "Holm familywise control retains nine tasks from those values."
+      ],
+      "limits": [
+        "The statistical family definition admits methodological debate.",
+        "Fifteen tasks remain significant under Benjamini-Hochberg control.",
+        "Nine tasks remain significant under Holm control.",
+        "Prov-GigaPath remains numerically best on 25 of 26 tasks.",
+        "Exact adjusted p-values require the unrounded p-values.",
+        "No clinical harm, fraud, or misconduct is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "El modelo de patología digital mejora significativamente el resultado en 18 de 26 tareas.",
+        "consequence": "El número de mejoras con respaldo estadístico puede disminuir al considerar las 26 pruebas juntas."
+      },
+      "error_type_label": "Statistical tests and uncertainty",
+      "included_in_citation_reach": true
+    },
+    {
       "id": "XM10",
       "title": "Stereographic Spherical Sliced Wasserstein Distances",
       "error_type": "theory",
@@ -14239,9 +14690,9 @@
   "citation_reach": {
     "groups": {
       "validation-leakage": {
-        "papers": 41,
-        "with_count": 41,
-        "citations": 6046
+        "papers": 46,
+        "with_count": 46,
+        "citations": 9487
       },
       "theory": {
         "papers": 81,
@@ -14254,9 +14705,9 @@
         "citations": 1331
       },
       "statistical-inference": {
-        "papers": 26,
-        "with_count": 26,
-        "citations": 1602
+        "papers": 30,
+        "with_count": 30,
+        "citations": 3409
       },
       "data-handling": {
         "papers": 9,
@@ -14269,20 +14720,20 @@
         "citations": 1975
       },
       "metrics": {
-        "papers": 20,
-        "with_count": 19,
-        "citations": 2158
+        "papers": 21,
+        "with_count": 20,
+        "citations": 2531
       },
       "dependent-samples": {
-        "papers": 17,
-        "with_count": 17,
-        "citations": 1983
+        "papers": 18,
+        "with_count": 18,
+        "citations": 2039
       }
     },
-    "included_papers": 239,
+    "included_papers": 250,
     "excluded_rectified_papers": 1,
-    "papers_with_count": 230,
-    "citations": 16391,
+    "papers_with_count": 241,
+    "citations": 22068,
     "sources": [
       "Crossref",
       "OpenAIRE",
