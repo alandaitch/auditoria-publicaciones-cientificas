@@ -1,11 +1,11 @@
 {
-  "snapshot_utc": "2026-12-01T23:32:10.850090+00:00",
-  "exported_utc": "2026-12-01T23:32:11.762203+00:00",
-  "count": 253,
+  "snapshot_utc": "2026-12-02T23:25:57.422508+00:00",
+  "exported_utc": "2026-12-02T23:26:43.007011+00:00",
+  "count": 267,
   "total_audited": 320,
   "pending_initial_sends": 0,
   "uncertain_initial_sends": 1,
-  "sent_awaiting_ten_days": 66,
+  "sent_awaiting_ten_days": 52,
   "method_note": "Independent AI-assisted audit. Observations are bounded and not editorial rulings.",
   "cases": [
     {
@@ -12904,6 +12904,813 @@
       "included_in_citation_reach": true
     },
     {
+      "id": "L300058",
+      "title": "Astrocytes enable amygdala neural representations supporting memory",
+      "error_type": "dependent-samples",
+      "journal": "Nature",
+      "publication_date": "2026-02-11",
+      "doi": "10.1038/s41586-025-10068-0",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061616/",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "La manipulación de astrocitos modifica representaciones neuronales en la amígdala.",
+      "observation": "Central neuronal readout tests treat neurons nested within manipulated mice as independent biological replicates.",
+      "consequence": "La magnitud del respaldo estadístico depende de las diferencias entre ratones manipulados.",
+      "citation_count": 32,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7128600531",
+      "citations_as_of": "2026-11-25",
+      "location": "Figuras 3e, 4g y 4h; codificación neuronal y resultados de lectura previa al BLA.",
+      "evidence": [
+        "La Figura 4g reporta p=0.0062 utilizando 28 neuronas de diez ratones.",
+        "Reanálisis por ratón da una exacta etiqueta-permutación de dos caras p=0.1905.",
+        "La Figura 4h reporta la igual-variancia t(105)=2.235 y p=0.0275 a través de neuronas.",
+        "La prueba de Welch da p=0.0557 y un signo de ratón pareado da p=0.1875.",
+        "Pruebas de la Figura 3e 352 neuronas de 15 ratones y omite identificadores de neurona a ratón.",
+        "Su publicación p=0.0231 es un frágil resultado de la qui-cuadra de nivel neurono."
+      ],
+      "limits": [
+        "La Figura 3h sobrevive a pruebas de permutación exactas de nivel del ratón.",
+        "Las pruebas conductuales de nivel de ratón siguen sin ser afectadas.",
+        "Las pruebas exactas de sensibilidad no son reemplazos jerárquicos únicos.",
+        "La figura 3e carece de cartografías neuronas a masajes para la reconstrucción corregida.",
+        "No se infiere daño clínico, fraude, mala conducta o invalidez general."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "location": "Figures 3e, 4g, and 4h; neuronal encoding and BLA-prefrontal readout Results.",
+        "evidence": [
+          "Figure 4g reports p=0.0062 using 28 neurons from ten mice.",
+          "Reanalysis by mouse gives an exact two-sided label-permutation p=0.1905.",
+          "Figure 4h reports equal-variance t(105)=2.235 and p=0.0275 across neurons.",
+          "Welch's test gives p=0.0557 and a paired mouse sign-flip gives p=0.1875.",
+          "Figure 3e tests 352 neurons from 15 mice and omits neuron-to-mouse identifiers.",
+          "Its published p=0.0231 is a fragile neuron-level chi-square result."
+        ],
+        "limits": [
+          "Figure 3h survives exact mouse-level permutation testing.",
+          "Mouse-level behavioral evidence remains unaffected.",
+          "The exact sensitivity tests are not unique hierarchical replacements.",
+          "Figure 3e lacks neuron-to-mouse mappings for corrected reconstruction.",
+          "No clinical harm, fraud, misconduct, or general invalidity is inferred."
+        ]
+      },
+      "error_type_label": "Observaciones dependientes tratadas como independientes",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300059",
+      "title": "A combinatorial neural code for long-term motor memory",
+      "error_type": "dependent-samples",
+      "journal": "Nature",
+      "publication_date": "2024-11-13",
+      "doi": "10.1038/s41586-024-08193-3",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11735397/",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "Las representaciones neuronales emparejadas sostienen un código para memoria motora a largo plazo.",
+      "observation": "Las pruebas de pareja central tratan múltiples campos de vista de cada ratón como réplicas biológicas independientes.",
+      "consequence": "Las diferencias entre campos visuales no determinan por sí solas su consistencia entre animales.",
+      "citation_count": 40,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4404306026",
+      "citations_as_of": "2026-11-25",
+      "location": "Figuras 4 y 5 y Figura 10 de Datos Extendidos.",
+      "evidence": [
+        "La Figura 4 utiliza 33 campos de vista desde cinco ratones y siete campos desde tres ratones como pares independientes.",
+        "La Figura 5 reporta cuatro pruebas pares usando ocho campos de vista desde sólo tres ratones.",
+        "Un conjunto de datos oficial relacionado da una correlación intraclase de 0.736 entre campos de los mismos ratones.",
+        "El periódico afirma que la variabilidad es mayor entre ratones que dentro de los campos de cada ratón.",
+        "Las hojas de fuente oficiales omiten mapas de campo a ratón para las pruebas de la figura principal desafiada.",
+        "Dos datos ampliados Figura 10 p-valores también fallan la reproducción directa de la hoja de fuente oficial."
+      ],
+      "limits": [
+        "Los valores de p agrupados no pueden ser reconstruidos sin identificadores de campo a ratón.",
+        "Todas las diferencias de campo de la Figura 5 comparten la dirección comunicada.",
+        "Una correlación de datos extendida sobrevive a la agregación por el comportamiento del nivel del ratón.",
+        "Varios efectos son grandes y pueden sobrevivir el análisis jerárquico correcto.",
+        "No se infiere daño clínico, fraude, mala conducta o invalidez general."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "observation": "Central paired tests treat multiple fields of view from each mouse as independent biological replicates.",
+        "location": "Figures 4 and 5 and Extended Data Figure 10.",
+        "evidence": [
+          "Figure 4 uses 33 fields of view from five mice and seven fields from three mice as independent pairs.",
+          "Figure 5 reports four paired tests using eight fields of view from only three mice.",
+          "A related official dataset gives an intraclass correlation of 0.736 among fields from the same mice.",
+          "The paper states that variability is greater between mice than within each mouse's fields.",
+          "The official source sheets omit field-to-mouse mappings for the challenged main-figure tests.",
+          "Two Extended Data Figure 10 p-values also fail direct reproduction from the official source sheet."
+        ],
+        "limits": [
+          "Exact clustered p-values cannot be reconstructed without field-to-mouse identifiers.",
+          "All Figure 5 field differences share the reported direction.",
+          "One Extended Data correlation survives aggregation by mouse-level behavior.",
+          "Several effects are large and may survive correct hierarchical analysis.",
+          "No clinical harm, fraud, misconduct, or general invalidity is inferred."
+        ]
+      },
+      "error_type_label": "Observaciones dependientes tratadas como independientes",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300060",
+      "title": "Crym-positive striatal astrocytes gate perseverative behaviour",
+      "error_type": "dependent-samples",
+      "journal": "Nature",
+      "publication_date": "2024-02-28",
+      "doi": "10.1038/s41586-024-07138-0",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10937394/",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "Las mediciones electrofisiológicas vinculan astrocitos estriatales con cambios relacionados con perseveración.",
+      "observation": "Central electrophysiology tests treat cells nested within manipulated mice as independent biological replicates.",
+      "consequence": "El contraste de 16 células requiere estimar la variación entre sus cuatro ratones.",
+      "citation_count": 64,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4392228819",
+      "citations_as_of": "2026-11-25",
+      "location": "Figuras 3g, 3h, 3m, 4f y 4j; Datos ampliados Figura 10.",
+      "evidence": [
+        "Los informes de la Figura 4j emparejaron t(15)=3.152 y p=0.006577 de 16 células pertenecientes a cuatro ratones.",
+        "Los grados de libertad confirman que las células, no los ratones, formaron la muestra inferencial.",
+        "El mismo tratamiento a nivel celular se repite en varios paneles centrales de electrofisiología.",
+        "Las manipulaciones Virales y Crym ocurren a nivel del ratón, creando una dependencia compartida dentro del uso.",
+        "Libros de trabajo oficiales omiten identificadores de células a uso requeridos para la reconstrucción agrupada."
+      ],
+      "limits": [
+        "La auditoría no muestra que ningún efecto sináptico revierte después de agruparse.",
+        "Varios efectos podrían seguir siendo significativos bajo un análisis jerárquico válido.",
+        "Catorce de dieciséis celdas figura 4j se mueven en la dirección informada.",
+        "El comportamiento a nivel de ratón y la evidencia de cFOS siguen sin afectarse.",
+        "No se infiere daño clínico, fraude, mala conducta o invalidez general."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "location": "Figures 3g, 3h, 3m, 4f, and 4j; Extended Data Figure 10.",
+        "evidence": [
+          "Figure 4j reports paired t(15)=3.152 and p=0.006577 from 16 cells belonging to four mice.",
+          "The degrees of freedom confirm that cells, not mice, formed the inferential sample.",
+          "The same cell-level treatment recurs across several central electrophysiology panels.",
+          "Viral and Crym manipulations occur at mouse level, creating shared within-mouse dependence.",
+          "Official workbooks omit cell-to-mouse identifiers required for clustered reconstruction."
+        ],
+        "limits": [
+          "The audit does not show that any synaptic effect reverses after clustering.",
+          "Several effects could remain significant under valid hierarchical analysis.",
+          "Fourteen of sixteen Figure 4j cells move in the reported direction.",
+          "Mouse-level behavior and cFOS evidence remain unaffected.",
+          "No clinical harm, fraud, misconduct, or general invalidity is inferred."
+        ]
+      },
+      "error_type_label": "Observaciones dependientes tratadas como independientes",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300061",
+      "title": "Neutrophils drive vascular occlusion, tumour necrosis and metastasis",
+      "error_type": "dependent-samples",
+      "journal": "Nature",
+      "publication_date": "2025-07-16",
+      "doi": "10.1038/s41586-025-09278-3",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12422981/",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "Las mediciones celulares respaldan diferencias en el mecanismo vascular y tumoral estudiado.",
+      "observation": "La Figura 2 trata miles de células de tres tumores o pacientes como réplicas independientes.",
+      "consequence": "La precisión de la comparación humana depende de tres tumores o pacientes independientes.",
+      "citation_count": 111,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4412479349",
+      "citations_as_of": "2026-11-25",
+      "location": "Figura 2c, 2d, 2f, 2g, 2j y 2k.",
+      "evidence": [
+        "Paneles 2c-d test 426 versus 291 células originarias de tres tumores del ratón.",
+        "Paneles 2f-g prueba 2,186 versus 1,739 células originarias de tres tumores del ratón.",
+        "Paneles 2j-k prueba 1.136 contra 1.646 células originarias de tres pacientes.",
+        "La leyenda especifica las pruebas t no deseadas de dos caras en las mediciones de celdas mancomunadas.",
+        "Las regiones perinecrotas y de control ocurren dentro de los mismos tumores, agregando pares ignorados.",
+        "El libro oficial omite tumores, pacientes, imagen, región y identificadores de componentes celulares."
+      ],
+      "limits": [
+        "Los valores de p-aware de cúster no pueden ser reconstruidos sin identificadores de tumor.",
+        "Varios efectos descriptivos son grandes y pueden sobrevivir el análisis correcto.",
+        "El límite exacto de tres líneas de resolución no es un valor de p corregido.",
+        "Sigue habiendo transcripción, TGF-beta, PAD4, DNase y evidencias a nivel de ratón.",
+        "No se infiere daño clínico, fraude, mala conducta o invalidez general."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "observation": "Figure 2 treats thousands of cells from three tumours or patients as independent replicates.",
+        "location": "Figure 2c, 2d, 2f, 2g, 2j, and 2k.",
+        "evidence": [
+          "Panels 2c-d test 426 versus 291 cells originating from three mouse tumours.",
+          "Panels 2f-g test 2,186 versus 1,739 cells originating from three mouse tumours.",
+          "Panels 2j-k test 1,136 versus 1,646 cells originating from three patients.",
+          "The legend specifies unpaired two-sided t-tests on pooled cell measurements.",
+          "Perinecrotic and control regions occur within the same tumours, adding ignored pairing.",
+          "The official workbook omits tumour, patient, image, region, and cell-cluster identifiers."
+        ],
+        "limits": [
+          "Cluster-aware p-values cannot be reconstructed without tumour identifiers.",
+          "Several descriptive effects are large and may survive correct analysis.",
+          "The exact three-pair resolution bound is not a corrected p-value.",
+          "Transcriptomic, TGF-beta, PAD4, DNase, and mouse-level evidence remain.",
+          "No clinical harm, fraud, misconduct, or general invalidity is inferred."
+        ]
+      },
+      "error_type_label": "Observaciones dependientes tratadas como independientes",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300062",
+      "title": "Early prediction of preeclampsia in pregnancy with cell-free RNA",
+      "error_type": "statistical-inference",
+      "journal": "Nature",
+      "publication_date": "2022-02-09",
+      "doi": "10.1038/s41586-022-04410-z",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971130/",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "El modelo anticipa preeclampsia con las bandas de confianza del 90 % publicadas.",
+      "observation": "El código oficial multiplica los errores estándar AUROC por 0.05 cuando se construyen intervalos de confianza declarados 90%.",
+      "consequence": "Las bandas calculadas subestiman la incertidumbre de la discriminación predictiva.",
+      "citation_count": 287,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4210865385",
+      "citations_as_of": "2026-11-25",
+      "location": "Resultados de predicción de riesgo, Figura 3, Tabla de datos ampliada 3, y analysis/util/ml_utils.py.",
+      "evidence": [
+        "Un intervalo normal del 90% central requiere 1.6448536 veces el error estándar.",
+        "La rama analítica oficial en su lugar utiliza 0.05 veces el error estándar.",
+        "Esto subestima cada intervalo afectado de media anchura aproximadamente 32.897 veces.",
+        "La cobertura normal central resultante es aproximadamente 3.99%, no 90%.",
+        "El cuaderno de prepublicación v1 almacena las mismas salidas estrechas más tarde redondeadas en el artículo.",
+        "La validación 1 cambia de 0,71 [0,70-0,72] a aproximadamente [0,53-0,89] bajo la misma aproximación."
+      ],
+      "limits": [
+        "Las estimaciones de puntos de la AUROC siguen sin modificarse.",
+        "Sensibilidad, especificidad, valor predictivo y intervalos de proporción usan rutinas separadas.",
+        "Los intervalos de validación de la misma aproximación corregidos permanecen por encima de las posibilidades.",
+        "Los intervalos preferidos de DeLong o bootstrap requieren puntajes de predicción crudos.",
+        "No se infiere daño clínico, fraude, mala conducta o invalidez general."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "observation": "Official code multiplies AUROC standard errors by 0.05 when constructing stated 90% confidence intervals.",
+        "location": "Risk prediction results, Figure 3, Extended Data Table 3, and analysis/util/ml_utils.py.",
+        "evidence": [
+          "A central 90% normal interval requires 1.6448536 times the standard error.",
+          "The official analytic branch instead uses 0.05 times the standard error.",
+          "This understates every affected interval half-width approximately 32.897-fold.",
+          "The resulting central normal coverage is approximately 3.99%, not 90%.",
+          "The prepublication v1 notebook stores the same narrow outputs later rounded in the article.",
+          "Validation 1 changes from 0.71 [0.70-0.72] to approximately [0.53-0.89] under the same approximation."
+        ],
+        "limits": [
+          "AUROC point estimates remain unchanged.",
+          "Sensitivity, specificity, predictive-value, and proportion intervals use separate routines.",
+          "Corrected same-approximation validation intervals remain above chance.",
+          "Preferred DeLong or bootstrap intervals require raw prediction scores.",
+          "No clinical harm, fraud, misconduct, or general invalidity is inferred."
+        ]
+      },
+      "error_type_label": "Pruebas estadísticas e incertidumbre",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300063",
+      "title": "Longitudinal measures of monkey brain structure and activity through adolescence predict cognitive maturation",
+      "error_type": "dependent-samples",
+      "journal": "Nature Neuroscience",
+      "publication_date": "2025-10-27",
+      "doi": "10.1038/s41593-025-02076-0",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586175/",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "Los modelos longitudinales detectan cambios en la estructura cerebral de primates.",
+      "observation": "Two GAMMs treat Monte Carlo bootstrap outputs as thousands of inferential observations.",
+      "consequence": "Las diferencias entre animales y mediciones originales determinan la precisión de las tendencias.",
+      "citation_count": 16,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4415580220",
+      "citations_as_of": "2026-11-25",
+      "location": "Gráfico 3 Análisis de la dimensión poblacional y la rotación subespacial.",
+      "evidence": [
+        "La GAMM de dimensión completa encaja con 10.000 muestras de neuronas albergadas en ocho monos.",
+        "Sus etiquetas de mesa lanzadas cada fila completa con el identificador único All.",
+        "La rotación GAMM se ajusta a 7.500 muestras de neuronas a través de cuatro monos.",
+        "Sus 500 niveles de identificador son números de iteración de arranque, no identidades de mono.",
+        "Los grados de denominación publicados son de 10.000 menos uno y 7.500 menos uno.",
+        "Los scripts oficiales y los datos reproducen las estadísticas de escala de filas reportadas."
+      ],
+      "limits": [
+        "La agregación ingenua a la edad-bin significa preservar ambas direcciones de desarrollo.",
+        "La inferencia correcta del nivel animal requiere asignaciones neuronas a monos.",
+        "Los resultados de comportamiento, anatómicos y de un solo nueurón quedan fuera de esta objeción.",
+        "El desajuste de la notificación de numerador-degrado no se trata como un hallazgo separado.",
+        "No se infiere daño clínico, fraude, mala conducta o invalidez general."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "location": "Figure 3 population-dimensionality and subspace-rotation analyses.",
+        "evidence": [
+          "The full-dimensionality GAMM fits 10,000 resamples from pooled neurons across eight monkeys.",
+          "Its released table labels every complete row with the single identifier All.",
+          "The rotation GAMM fits 7,500 resamples from pooled neurons across four monkeys.",
+          "Its 500 identifier levels are bootstrap iteration numbers, not monkey identities.",
+          "Published denominator degrees equal 10,000 minus one and 7,500 minus one.",
+          "Official scripts and data reproduce the reported row-scale statistics."
+        ],
+        "limits": [
+          "Naive aggregation to age-bin means preserves both developmental directions.",
+          "Correct animal-level inference requires neuron-to-monkey assignments.",
+          "Behavioral, anatomical, and single-neuron results remain outside this objection.",
+          "The numerator-degree reporting mismatch is not treated as a separate finding.",
+          "No clinical harm, fraud, misconduct, or general invalidity is inferred."
+        ]
+      },
+      "error_type_label": "Observaciones dependientes tratadas como independientes",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300064",
+      "title": "Fast and sensitive GCaMP calcium indicators for imaging neural populations",
+      "error_type": "dependent-samples",
+      "journal": "Nature",
+      "publication_date": "2023-03-15",
+      "doi": "10.1038/s41586-023-05828-9",
+      "source_url": "https://www.nature.com/articles/s41586-023-05828-9",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "La comparación en animales respalda diferencias de desempeño entre indicadores de calcio.",
+      "observation": "En la figura 3 se tratan las células o los FOV anidados dentro de tres a seis ratones como observaciones inferenciales independientes.",
+      "consequence": "La precisión de la ventaja entre indicadores exige contar ratones además de células.",
+      "citation_count": 980,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4324344199",
+      "citations_as_of": "2026-11-25",
+      "location": "Gráfico 3e-g, métodos estadísticos y resumen de la presentación de informes sobre la naturaleza.",
+      "evidence": [
+        "La figura 3e compara 124-655 células de sólo tres a seis ratones por sensor.",
+        "La Figura 3g compara 848-1,253 células de sólo tres a seis ratones por sensor.",
+        "En cambio, la Figura 3f compara 12-26 FOVs, aún anidados entre tres y seis ratones.",
+        "Métodos publicados reportan pruebas de rango ordinario o ANOVA sin efectos de ratón.",
+        "Los p-valores publicados pares alcanzan 8.7e-103, a pesar de pocos animales independientes.",
+        "No publico Figura 3 cartografía de células a usos o reanálisis jerárquico se localizó."
+      ],
+      "limits": [
+        "Los efectos agrupados exactos no pueden ser reconstruidos sin identificadores del ratón.",
+        "Los suelos de la resolución de la permutación diagnostican el desajuste de la escala; no son valores de p corregidos.",
+        "Las grandes diferencias descriptivas pueden sobrevivir a un análisis jerárquico.",
+        "Proteína purificada, cultura, mosca, pez cebra y ensayos unidos por células permanecen fuera de alcance.",
+        "No se infiere fraude, mala conducta, daño clínico o invalidez general."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "observation": "Figure 3 treats cells or FOVs nested within three to six mice as independent inferential observations.",
+        "location": "Figure 3e-g, statistical methods, and Nature Reporting Summary.",
+        "evidence": [
+          "Figure 3e compares 124-655 cells from only three to six mice per sensor.",
+          "Figure 3g compares 848-1,253 cells from only three to six mice per sensor.",
+          "Figure 3f instead compares 12-26 FOVs, still nested within three to six mice.",
+          "Published methods report ordinary rank tests or ANOVA without mouse effects.",
+          "Published pairwise p-values reach 8.7e-103, despite few independent animals.",
+          "No public Figure 3 cell-to-mouse mapping or hierarchical reanalysis was located."
+        ],
+        "limits": [
+          "The exact clustered effects cannot be reconstructed without mouse identifiers.",
+          "Permutation-resolution floors diagnose scale mismatch; they are not corrected p-values.",
+          "Large descriptive differences may survive a hierarchical analysis.",
+          "Purified-protein, culture, fly, zebrafish, and cell-attached assays remain outside scope.",
+          "No fraud, misconduct, clinical harm, or general invalidity is inferred."
+        ]
+      },
+      "error_type_label": "Observaciones dependientes tratadas como independientes",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300065",
+      "title": "Single-dose psilocybin rapidly and sustainably relieves allodynia and anxiodepressive-like behaviors in mouse models of chronic pain",
+      "error_type": "dependent-samples",
+      "journal": "Nature Neuroscience",
+      "publication_date": "2025-10-02",
+      "doi": "10.1038/s41593-025-02068-0",
+      "source_url": "https://www.nature.com/articles/s41593-025-02068-0",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "La respuesta neuronal respalda cambios tras psilocibina en los modelos murinos de dolor.",
+      "observation": "La Figura 5 trata las neuronas anidadas dentro de tres o cuatro ratones como réplicas independientes e ignora las mediciones emparejadas.",
+      "consequence": "La evidencia neuronal requiere respetar el emparejamiento temporal y la agrupación por ratón.",
+      "citation_count": 33,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4414747399",
+      "citations_as_of": "2026-11-25",
+      "location": "Figura 5b,d, su libro de trabajo fuente, resultados y métodos.",
+      "evidence": [
+        "La figura 5 basal SNI informa U=6,528 y p=3.7e-29 a través de 418 neuronas a partir de siete ratones.",
+        "Figura 5 informes de base de CFA U=2,049 y p=1.1e-23 en 249 neuronas a partir de seis ratones.",
+        "El código independiente reproduce ambos valores al tratar cada neurona como independiente.",
+        "Las pruebas de ocho grupos también descartan el emparejamiento de postes de referencia entre un punto de referencia.",
+        "El libro de trabajo oficial contiene hileras de neurona pero no hay identificadores de ratón o FOV.",
+        "El resumen utiliza estos análisis para apoyar la normalización del CAC por psilocina."
+      ],
+      "limits": [
+        "Los efectos a nivel animal no pueden ser reconstruidos sin identificadores del ratón.",
+        "Las direcciones de nivel celular son fuertes tanto en los modelos SNI como en los CFA.",
+        "Los resultados de comportamiento a nivel de ratón permanecen fuera de esta objeción.",
+        "El análisis no muestra que la psilocina carece de un efecto neuronal a nivel animal.",
+        "No se infiere fraude, falta de conducta, eficacia clínica o invalidez general."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "observation": "Figure 5 treats neurons nested within three or four mice as independent replicates and ignores paired measurements.",
+        "location": "Figure 5b,d, its source workbook, Results, and Methods.",
+        "evidence": [
+          "Figure 5 baseline SNI reports U=6,528 and p=3.7e-29 across 418 neurons from seven mice.",
+          "Figure 5 baseline CFA reports U=2,049 and p=1.1e-23 across 249 neurons from six mice.",
+          "Independent code reproduces both values by treating every neuron as independent.",
+          "The eight-group tests also discard known within-neuron baseline-post pairing.",
+          "The official workbook contains neuron rows but no mouse or FOV identifiers.",
+          "The abstract uses these analyses to support ACC normalization by psilocin."
+        ],
+        "limits": [
+          "Animal-level effects cannot be reconstructed without mouse identifiers.",
+          "Cell-level directions are strong in both SNI and CFA models.",
+          "Mouse-level behavioral results remain outside this objection.",
+          "The analysis does not show psilocin lacks an animal-level neuronal effect.",
+          "No fraud, misconduct, clinical efficacy, or general invalidity is inferred."
+        ]
+      },
+      "error_type_label": "Observaciones dependientes tratadas como independientes",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300066",
+      "title": "Circuit response to neuromodulation characterized with simultaneous deep brain stimulation and precision neuroimaging in humans",
+      "error_type": "statistical-inference",
+      "journal": "Nature Neuroscience",
+      "publication_date": "2026-03-13",
+      "doi": "10.1038/s41593-026-02228-w",
+      "source_url": "https://www.nature.com/articles/s41593-026-02228-w",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "Las conexiones seleccionadas describen una respuesta característica del circuito a la neuromodulación.",
+      "observation": "La Figura 5 utiliza la selección de bordes no corregidos con confirmación de los mismos datos, mientras que se reduce a la mitad un valor de ANOVA.",
+      "consequence": "La evidencia por conexión exige validación independiente y revisar el umbral del contraste repetido.",
+      "citation_count": 10,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7135194605",
+      "citations_as_of": "2026-11-25",
+      "location": "Figura 5c-e, Datos Extendidos Figura 5, Resumen de la presentación de informes y código de selección oficial.",
+      "evidence": [
+        "El selector oficial se inclina sobre las columnas y umbrales de FC prueba t independientemente cruda en p<0.05.",
+        "Nunca llama al ayudante de FDR disponible del repositorio.",
+        "Los 29 bordes seleccionados se dividieron en nueve bordes normalizados y veinte denormalizados, igualando la Figura 5.",
+        "Figura 5c y 5e reutilizar los mismos bordes seleccionados para las pruebas de confirmación ordinarias.",
+        "Informes 5d F(2,39)=2.92 y p=0.036 across fourteen repeated patients.",
+        "Los datos fuente reproducen F(2,26)=2.91883 con p=0.07185.",
+        "La p publicada equivale a la p de cola superior válida dividida por dos."
+      ],
+      "limits": [
+        "Los arrays de bordes brutos no estaban disponibles para una lista completa de FDR.",
+        "El repositorio de códigos incluye los marcadores de posición, aunque sus salidas coinciden con la matriz de origen.",
+        "Un análisis corregido podría retener algunos efectos de SCAN.",
+        "Los resultados clínicos, de recursos, de predicción y de respuesta a bloques siguen siendo de alcance externo.",
+        "No se infiere fraude, mala conducta o daño clínico."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "observation": "Figure 5 uses uncorrected edge selection with same-data confirmation, while one repeated-measures ANOVA p-value is halved.",
+        "location": "Figure 5c-e, Extended Data Figure 5, Reporting Summary, and official selection code.",
+        "evidence": [
+          "The official selector loops over FC columns and thresholds raw independent t-tests at p<0.05.",
+          "It never calls the repository's available FDR helper.",
+          "The selected 29 edges split into nine normalized and twenty denormalized edges, matching Figure 5.",
+          "Figure 5c and 5e reuse those same selected edges for ordinary confirmation tests.",
+          "Figure 5d reports F(2,39)=2.92 and p=0.036 across fourteen repeated patients.",
+          "The source data reproduce F(2,26)=2.91883 with p=0.07185.",
+          "The published p equals the valid upper-tail p divided by two."
+        ],
+        "limits": [
+          "Raw edge arrays were unavailable for a full FDR-corrected list.",
+          "The code repository includes placeholders, although its outputs match the source matrix.",
+          "A corrected analysis could retain some SCAN effects.",
+          "Clinical, resource, prediction, and block-response results remain outside scope.",
+          "No fraud, misconduct, or clinical harm is inferred."
+        ]
+      },
+      "error_type_label": "Pruebas estadísticas e incertidumbre",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300067",
+      "title": "The astrocytic ensemble acts as a multiday trace to stabilize memory",
+      "error_type": "dependent-samples",
+      "journal": "Nature",
+      "publication_date": "2025-10-15",
+      "doi": "10.1038/s41586-025-09619-2",
+      "source_url": "https://www.nature.com/articles/s41586-025-09619-2",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "Las respuestas de los astrocitos respaldan una traza que persiste durante varios días.",
+      "observation": "En la Figura 4 se tratan los astrocitos anidados dentro de tres a cinco ratones como observaciones inferenciales independientes.",
+      "consequence": "La precisión de la traza requiere considerar cuántos ratones aportaron esas células.",
+      "citation_count": 67,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4415196205",
+      "citations_as_of": "2026-11-25",
+      "location": "Gráfico 4c,e,f,n, Cuadro 1 Suplementario y métodos estadísticos.",
+      "evidence": [
+        "La Figura 4e-f analiza 18-28 astrocitos de cinco ratones por grupo.",
+        "El libro de trabajo oficial contiene 140 celdas en seis grupos.",
+        "La ANOVA publica informes F(5,134), exactamente 140 menos seis grupos.",
+        "La Figura 4c prueba de forma similar las células obtenidas a partir de cuatro ratones por grupo.",
+        "Pruebas de la Figura 4n 77-117 células obtenidas a partir de tres ratones por grupo.",
+        "El libro de trabajo proporciona identificadores de células pero no mapas de ratón."
+      ],
+      "limits": [
+        "Los efectos a nivel de ratón no pueden ser reconstruidos sin identificadores de células a mousas.",
+        "Los suelos de la resolución-permutación son diagnósticos, no valores de p corregidos.",
+        "La perturbación de los receptores de nivel de ratón y la evidencia conductual sigue siendo independiente.",
+        "La objeción no invalida el modelo completo de traza de memoria.",
+        "No se infiere fraude, mala conducta o daño clínico."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "observation": "Figure 4 treats astrocytes nested within three to five mice as independent inferential observations.",
+        "location": "Figure 4c,e,f,n, Supplementary Table 1, and statistical methods.",
+        "evidence": [
+          "Figure 4e-f analyzes 18-28 astrocytes from five mice per group.",
+          "The official workbook contains 140 cells across six groups.",
+          "The published ANOVA reports F(5,134), exactly 140 minus six groups.",
+          "Figure 4c similarly tests cells obtained from four mice per group.",
+          "Figure 4n tests 77-117 cells obtained from three mice per group.",
+          "The workbook provides cell identifiers but no mouse mappings."
+        ],
+        "limits": [
+          "Mouse-level effects cannot be reconstructed without cell-to-mouse identifiers.",
+          "Permutation-resolution floors are diagnostic, not corrected p values.",
+          "Mouse-level receptor perturbation and behavioral evidence remains independent.",
+          "The objection does not invalidate the full memory-trace model.",
+          "No fraud, misconduct, or clinical harm is inferred."
+        ]
+      },
+      "error_type_label": "Observaciones dependientes tratadas como independientes",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300068",
+      "title": "Clonal inactivation of TERT impairs stem cell competition",
+      "error_type": "dependent-samples",
+      "journal": "Nature",
+      "publication_date": "2024-07-17",
+      "doi": "10.1038/s41586-024-07700-w",
+      "source_url": "https://www.nature.com/articles/s41586-024-07700-w",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "El análisis de espermatocitos respalda diferencias tras inactivar TERT.",
+      "observation": "La Figura 4b trata 673 espermatocitos anidados dentro de doce ratones como observaciones independientes de la ANOVA.",
+      "consequence": "La evidencia del efecto genético depende de doce ratones además de las 673 células.",
+      "citation_count": 20,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4400729512",
+      "citations_as_of": "2026-11-25",
+      "location": "Figura 4b-c, Discusión, disponibilidad de datos y métodos estadísticos.",
+      "evidence": [
+        "El gráfico 4b reporta 168, 179, 155 y 171 espermatocitos de tres ratones por grupo.",
+        "Los métodos especifican una sola vía ANOVA con pruebas de pavo a través de esas distribuciones celulares.",
+        "La cifra indica p=0.00037, 0,0032 y 0.000063.",
+        "El genotipo es a nivel animal; las células de mosaico permanecen anidadas en animales y linajes.",
+        "Los materiales públicos no proporcionan un mapeo de células a masa ni de células a linaje.",
+        "El citado GEO adhesivo GSE14659 contiene microarrayos Arabidopsis, no datos de TERT murino."
+      ],
+      "limits": [
+        "Los mapas de células a masa y celdas a linaje no están disponibles.",
+        "Un análisis jerárquico corregido no puede ser reconstruido públicamente.",
+        "La competencia a nivel de ratón y los experimentos de rescate de MYC siguen siendo independientes.",
+        "La objeción se dirige a la interpretación de telomere-selection y a la reclamación de adhesión de datos.",
+        "No se infiere fraude, mala conducta o daño clínico."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "observation": "Figure 4b treats 673 spermatocytes nested within twelve mice as independent ANOVA observations.",
+        "location": "Figure 4b-c, Discussion, Data availability, and statistical methods.",
+        "evidence": [
+          "Figure 4b reports 168, 179, 155 and 171 spermatocytes from three mice per group.",
+          "Methods specify one-way ANOVA with Tukey tests across those cell distributions.",
+          "The figure reports p=0.00037, 0.0032 and 0.000063.",
+          "Genotype is animal-level; mosaic cells remain nested within animals and lineages.",
+          "Public materials provide no cell-to-mouse or cell-to-lineage mapping.",
+          "The cited GEO accession GSE14659 contains Arabidopsis microarrays, not murine TERT data."
+        ],
+        "limits": [
+          "Cell-to-mouse and cell-to-lineage mappings are unavailable.",
+          "A corrected hierarchical analysis cannot be reconstructed publicly.",
+          "Mouse-level competition and MYC-rescue experiments remain independent.",
+          "The objection targets the telomere-selection interpretation and data-accession claim.",
+          "No fraud, misconduct, or clinical harm is inferred."
+        ]
+      },
+      "error_type_label": "Observaciones dependientes tratadas como independientes",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300069",
+      "title": "Low-dimensional population dynamics in the brainstem gate REM sleep",
+      "error_type": "dependent-samples",
+      "journal": "Nature Neuroscience",
+      "publication_date": "2026-05-25",
+      "doi": "10.1038/s41593-026-02314-z",
+      "source_url": "https://www.nature.com/articles/s41593-026-02314-z",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "La dinámica cerebral de baja dimensión muestra diferencias en las comparaciones de decodificación.",
+      "observation": "Las figuras 2h y 5e utilizan repetidos tramos de prueba de trenes como observaciones inferenciales, sin medir la incertidumbre entre ratones; la Figura 5e también se enfrenta a su cuenta oficial de iteración de datos fuente.",
+      "consequence": "La variación entre particiones no establece que la ventaja sea reproducible entre ratones.",
+      "citation_count": 5,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7162341888",
+      "citations_as_of": "2026-11-25",
+      "location": "Gráficos 2h y 5e, Cuadro 1 Suplementario y métodos de AOD.",
+      "evidence": [
+        "La Figura 2h piscinas transiciones de seis ratones antes de repetidas divisiones aleatorias 70/30.",
+        "Sus pruebas t unilaterales utilizan 25 precisións divididas como n=25 con 24 grados de libertad.",
+        "Esas divisiones repetidas cuantifican la variabilidad de la partición, no la incertidumbre en temas biológicos.",
+        "Los datos de la fuente pública no pueden apoyar el reanálisis agrupado del horizonte de menos 110 segundos.",
+        "El gráfico 5e informa de diez iteraciones y T(9), mientras que el libro de trabajo oficial contiene quince valores por componente.",
+        "Ningún subconjunto de diez de quince reproduce la estadística publicada Figura 5e."
+      ],
+      "limits": [
+        "Las divisiones aleatorias pueden estimar el rendimiento en los juicios mantenidos de los sujetos observados.",
+        "La objeción se refiere a la generalización biológica y al horizonte preciso de 110 segundos.",
+        "La sensibilidad para dejar una salida retiene el rendimiento de la Figura 5.",
+        "Los resultados del vecino nivel de ratón preservan la dirección.",
+        "Los resultados de la estimulación causal siguen siendo independientemente informativos.",
+        "No se infiere fraude, mala conducta o daño clínico."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "observation": "Figures 2h and 5e use repeated train-test splits as inferential observations, without measuring uncertainty across mice; Figure 5e also conflicts with its official source-data iteration count.",
+        "location": "Figures 2h and 5e, Supplementary Table 1, and LDA methods.",
+        "evidence": [
+          "Figure 2h pools transitions from six mice before repeated random 70/30 splits.",
+          "Its one-sided t-tests use 25 split accuracies as n=25 with 24 degrees of freedom.",
+          "Those repeated splits quantify partition variability, not uncertainty across biological subjects.",
+          "The public source data cannot support grouped reanalysis of the reported minus-110-second horizon.",
+          "Figure 5e reports ten iterations and T(9), while the official workbook contains fifteen values per component.",
+          "No ten-of-fifteen subset reproduces the published Figure 5e statistic."
+        ],
+        "limits": [
+          "Random splits can estimate performance on held-out trials from the observed subjects.",
+          "The objection concerns biological generalization and the precise 110-second horizon.",
+          "Leave-one-mouse-out sensitivity retains Figure 5e performance.",
+          "Mouse-level neighboring results preserve direction.",
+          "The causal stimulation results remain independently informative.",
+          "No fraud, misconduct, or clinical harm is inferred."
+        ]
+      },
+      "error_type_label": "Observaciones dependientes tratadas como independientes",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300070",
+      "title": "Vectorized instructive signals in cortical dendrites",
+      "error_type": "dependent-samples",
+      "journal": "Nature",
+      "publication_date": "2026-02-25",
+      "doi": "10.1038/s41586-026-10190-7",
+      "source_url": "https://www.nature.com/articles/s41586-026-10190-7",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "Las perturbaciones respaldan señales instructivas vectoriales en dendritas corticales.",
+      "observation": "Central perturbation tests treat neurons or sessions nested within small mouse cohorts as independent replicates.",
+      "consequence": "La incertidumbre sobre la respuesta a las perturbaciones requiere considerar qué ratón aportó cada registro.",
+      "citation_count": 42,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7131429407",
+      "citations_as_of": "2026-11-25",
+      "location": "Figuras 3j y 5h, Datos ampliados Figura 15, libro de trabajo de fuentes y Métodos.",
+      "evidence": [
+        "Figura 3j prueba 1.886 neuronas de 56 sesiones en cuatro ratones.",
+        "Su test pareado de nivel neuron reproduce p=9.02e-214.",
+        "Figura 5h prueba sesiones diarias de cuatro ratones perturbados y seis distintos de control.",
+        "En cambio, la capción describe cuatro ratones y una condición de control opto-off.",
+        "Los métodos indican que las grabaciones de cierre solo utilizaron la optogenética en la condición.",
+        "El reanálisis a nivel animal cambia los valores de sesión extrema p a valores cercanos a 0.05.",
+        "El contraste de cambio de precisión se vuelve exacto p=0.0619.",
+        "El libro de trabajo oficial también duplica una fila de recompensa incorrecta."
+      ],
+      "limits": [
+        "Los contrastes a nivel animal preservan algún apoyo conductual.",
+        "El pedido de mouso perturbio se infiere de la estructura del libro de trabajo.",
+        "Los últimos contrastes entre grupos y recompensa siguen siendo compatibles.",
+        "La fila duplicada no generó el gráfico mostrado.",
+        "La objeción no invalida todos los resultados dendriáticos.",
+        "No se infiere fraude, mala conducta o daño clínico."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "location": "Figures 3j and 5h, Extended Data Figure 15, source workbook, and Methods.",
+        "evidence": [
+          "Figure 3j tests 1,886 neurons from 56 sessions in four mice.",
+          "Its neuron-level paired test reproduces p=9.02e-214.",
+          "Figure 5h tests daily sessions from four perturbed and six distinct control mice.",
+          "The caption instead describes four mice and a control opto-off condition.",
+          "Methods state that closed-loop recordings used optogenetics only in the on condition.",
+          "Animal-level reanalysis changes extreme session p values to values near 0.05.",
+          "The accuracy change contrast becomes exact p=0.0619.",
+          "The official workbook also duplicates an incorrect reward row."
+        ],
+        "limits": [
+          "Animal-level contrasts preserve some behavioral support.",
+          "The perturbed-mouse ordering is inferred from workbook structure.",
+          "Late between-group and reward contrasts remain supported.",
+          "The duplicated row did not generate the displayed graph.",
+          "The objection does not invalidate all dendritic results.",
+          "No fraud, misconduct, or clinical harm is inferred."
+        ]
+      },
+      "error_type_label": "Observaciones dependientes tratadas como independientes",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300071",
+      "title": "The dynamic state of a prefrontal–hypothalamic–midbrain circuit commands behavioral transitions",
+      "error_type": "dependent-samples",
+      "journal": "Nature Neuroscience",
+      "publication_date": "2024-03-18",
+      "doi": "10.1038/s41593-024-01598-3",
+      "source_url": "https://www.nature.com/articles/s41593-024-01598-3",
+      "area": "Sin clasificar",
+      "severity": "Media",
+      "study_claim": "Las comparaciones de decodificación distinguen estados dinámicos del circuito neuronal.",
+      "observation": "Central decoding comparisons use phase bins and bootstrap draws as inferential replicates.",
+      "consequence": "La precisión del contraste requiere replicación biológica además de fases y remuestras.",
+      "citation_count": 26,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4392913761",
+      "citations_as_of": "2026-11-25",
+      "location": "Figuras 3b, 3f-g, 5a-b, Datos Extendidos Figura 4e y métodos estadísticos.",
+      "evidence": [
+        "Figura 3f-g prueba ocho bines de fase vecina derivados de tres ratones.",
+        "Sus estadísticas de t emparejados se reproducen exactamente con siete grados residuales de libertad.",
+        "Los cubos reutilizan los mismos ratones, células, épocas y firmas equipadas.",
+        "Las figuras 3b y 5a-b usan 1.000 botas o shuffle dibuja por condición como n.",
+        "Esas pruebas reportan t(1998), midiendo el muestreo en lugar de la incertidumbre biológica.",
+        "Datos extendidos La Figura 4e descarta el emparejamiento natural dentro del uso.",
+        "Su comparación social cambia de publicación P=0.0349 pares P=0.1116.",
+        "Con tres ratones positivos, el piso exacto de prueba de dos lados es P=0.25."
+      ],
+      "limits": [
+        "Cada ratón muestra la misma dirección de decodificación.",
+        "La alimentación y la exploración siguen siendo significativas bajo pruebas t pares.",
+        "Los efectos de la unión de fase son descriptivamente grandes.",
+        "Quedan efectos optogenéticos independientes a nivel animal.",
+        "La objeción no invalida todo el modelo de circuito.",
+        "No se infiere fraude, mala conducta o daño clínico."
+      ],
+      "response_status": "Consulta enviada; sin evaluación científica registrada",
+      "public_journal_correction": "No verificada",
+      "original_wording": {
+        "location": "Figures 3b, 3f-g, 5a-b, Extended Data Figure 4e, and statistical methods.",
+        "evidence": [
+          "Figure 3f-g tests eight neighboring phase bins derived from three mice.",
+          "Its paired t statistics reproduce exactly with seven residual degrees of freedom.",
+          "The bins reuse the same mice, cells, epochs, and fitted signatures.",
+          "Figures 3b and 5a-b use 1,000 bootstrap or shuffle draws per condition as n.",
+          "Those tests report t(1998), measuring resampling rather than biological uncertainty.",
+          "Extended Data Figure 4e discards natural within-mouse pairing.",
+          "Its social comparison changes from published P=0.0349 to paired P=0.1116.",
+          "With three positive mice, the exact two-sided sign-test floor is P=0.25."
+        ],
+        "limits": [
+          "Every mouse shows the same decoding direction.",
+          "Feeding and exploration remain significant under paired t-tests.",
+          "The phase-bin effects are descriptively large.",
+          "Independent animal-level optogenetic effects remain.",
+          "The objection does not invalidate the whole circuit model.",
+          "No fraud, misconduct, or clinical harm is inferred."
+        ]
+      },
+      "error_type_label": "Observaciones dependientes tratadas como independientes",
+      "included_in_citation_reach": true
+    },
+    {
       "id": "XM10",
       "title": "Stereographic Spherical Sliced Wasserstein Distances",
       "error_type": "theory",
@@ -12977,9 +13784,9 @@
         "citations": 1331
       },
       "statistical-inference": {
-        "papers": 30,
-        "with_count": 30,
-        "citations": 3409
+        "papers": 32,
+        "with_count": 32,
+        "citations": 3706
       },
       "data-handling": {
         "papers": 9,
@@ -12997,15 +13804,15 @@
         "citations": 2531
       },
       "dependent-samples": {
-        "papers": 20,
-        "with_count": 20,
-        "citations": 2173
+        "papers": 32,
+        "with_count": 32,
+        "citations": 3609
       }
     },
-    "included_papers": 252,
+    "included_papers": 266,
     "excluded_rectified_papers": 1,
-    "papers_with_count": 243,
-    "citations": 22202,
+    "papers_with_count": 257,
+    "citations": 23935,
     "sources": [
       "Crossref",
       "OpenAIRE",
