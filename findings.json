@@ -1,11 +1,11 @@
 {
-  "snapshot_utc": "2026-12-02T23:25:57.422508+00:00",
-  "exported_utc": "2026-12-02T23:26:43.007011+00:00",
-  "count": 267,
+  "snapshot_utc": "2026-12-03T23:26:01.328882+00:00",
+  "exported_utc": "2026-12-03T23:26:47.329664+00:00",
+  "count": 282,
   "total_audited": 320,
   "pending_initial_sends": 0,
   "uncertain_initial_sends": 1,
-  "sent_awaiting_ten_days": 52,
+  "sent_awaiting_ten_days": 37,
   "method_note": "Independent AI-assisted audit. Observations are bounded and not editorial rulings.",
   "cases": [
     {
@@ -15331,6 +15331,651 @@
       "included_in_citation_reach": true
     },
     {
+      "id": "L300072",
+      "title": "Drugs of abuse hijack a mesolimbic pathway that processes homeostatic need",
+      "error_type": "dependent-samples",
+      "journal": "Science",
+      "publication_date": "2024-04-19",
+      "doi": "10.1126/science.adk6742",
+      "source_url": "https://www.science.org/doi/10.1126/science.adk6742",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "Mesolimbic circuit recordings support neural effects of the substances examined.",
+      "observation": "Figures 2-4 use neurons or repeated sessions from three mice as inferential replicates without modelling the animal hierarchy.",
+      "consequence": "Precision of the central figures depends on variation across three animals.",
+      "citation_count": 65,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4394933472",
+      "citations_as_of": "2026-11-25",
+      "location": "Figures 2-4, Figure S4, imaging methods, and released Dryad archive.",
+      "evidence": [
+        "Figures 2 through 4 pool neurons or sessions from three mice per imaging cohort.",
+        "Systemic cocaine or morphine exposure occurs at the mouse level.",
+        "Figure 3 trend regressions use fifteen repeated sessions from three mice.",
+        "Figure 3 Wilcoxon tests use 46, 68, or 97 neurons as n.",
+        "An exact two-sided Wilcoxon on three mouse summaries cannot attain P below 0.25.",
+        "Figure 4 tests up to 1,174 matched neurons from only three mice.",
+        "The released archive omits imaging data and neuron-to-mouse mappings.",
+        "Supplementary mouse-level synchrony results support direction but test different outcomes."
+      ],
+      "limits": [
+        "Within-neuron pairing reduces baseline heterogeneity.",
+        "The visual direction appears relatively consistent.",
+        "A hierarchical model could retain some effects.",
+        "Molecular, behavioral, FOS, and circuit experiments remain separate.",
+        "The objection does not invalidate all paper conclusions.",
+        "No fraud, misconduct, or clinical harm is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Los registros de circuitos mesolímbicos respaldan efectos neuronales de las sustancias analizadas.",
+        "consequence": "La precisión de las figuras centrales depende de la variación entre tres animales."
+      },
+      "error_type_label": "Dependent observations treated as independent",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300073",
+      "title": "Spatially clustered type I interferon responses at injury borderzones",
+      "error_type": "dependent-samples",
+      "journal": "Nature",
+      "publication_date": "2024-08-28",
+      "doi": "10.1038/s41586-024-07806-1",
+      "source_url": "https://www.nature.com/articles/s41586-024-07806-1",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "Spatial comparisons distinguish interferon responses by manipulated cell type.",
+      "observation": "Figure 3 uses repeated genes or thousands of spatial spots as genotype replicates despite two mice per conditional line.",
+      "consequence": "The cardiomyocyte–fibroblast difference loses significance when mice are compared and multiplicity is accounted for.",
+      "citation_count": 101,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4401947398",
+      "citations_as_of": "2026-11-25",
+      "location": "Figure 3c-d, Extended Data Figure 4f, source workbooks, and official analysis code.",
+      "evidence": [
+        "Figure 3c reports four WT mice and two mice per conditional genotype.",
+        "Its exact F=16.91085 arises by treating five genes as genotype replicates.",
+        "Averaging genes within mice gives F(5,8)=5.0886, P=0.0215.",
+        "The cardiomyocyte-versus-fibroblast comparison changes from P=0.0041 to corrected P=0.252.",
+        "Figure 3d reproduces reported contrasts only when 2,633 spots are pooled as replicates.",
+        "The released spot table removes mouse identifiers.",
+        "Extended Data Figure 4f contains two values per genotype, contradicting its caption.",
+        "Its mouse-aggregated omnibus result is F(5,6)=2.1888, P=0.184."
+      ],
+      "limits": [
+        "Both cardiomyocyte-knockout mice show the predicted direction.",
+        "Figure 3c retains a significant mouse-aggregated omnibus result.",
+        "Several planned contrasts remain supported parametrically.",
+        "Global IRF3 and pathology experiments remain informative.",
+        "The audit does not show cardiomyocytes are not initiators.",
+        "No fraud, misconduct, or clinical harm is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Las comparaciones espaciales distinguen respuestas al interferón según el tipo celular manipulado.",
+        "consequence": "La diferencia entre cardiomiocitos y fibroblastos pierde significación al comparar ratones y ajustar comparaciones."
+      },
+      "error_type_label": "Dependent observations treated as independent",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300074",
+      "title": "Replay of procedural memory is independent of the hippocampus",
+      "error_type": "reporting",
+      "journal": "Nature Neuroscience",
+      "publication_date": "2026-07-23",
+      "doi": "10.1038/s41593-026-02362-5",
+      "source_url": "https://www.nature.com/articles/s41593-026-02362-5",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The next-day weights support the conclusion about procedural memory reactivation.",
+      "observation": "The next-day CCA has incompatible F/P values and validates normalized absolute weights against a signed unnormalized null.",
+      "consequence": "Evidence for reactivation requires a null comparison using commensurate weights.",
+      "citation_count": 11,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7170145842",
+      "citations_as_of": "2026-11-25",
+      "location": "Figure 4g-j, CCA methods, official Figure 4 matrices, and cross-validation code.",
+      "evidence": [
+        "Figure 4 reports Wilks lambda=0.681, F(30,362)=1.21, P=0.02.",
+        "That F statistic implies P=0.2110, while Rao from lambda implies P=0.2050.",
+        "Official matrices instead give lambda=0.7087, F=1.0847, P=0.3515.",
+        "A valid 100,000-row permutation gives P=0.1265.",
+        "The official cross-validation observed statistic is an absolute normalized covariance share.",
+        "Its null statistic is signed and unnormalized.",
+        "Matching both scales changes component-one P from 0.0030 to 0.1169.",
+        "The analysis treats 101 rows from 23 sessions and ten mice as independent."
+      ],
+      "limits": [
+        "The first canonical correlation remains nominally significant under row permutation.",
+        "Rows remain clustered within sessions and mice.",
+        "The public data omit cluster identifiers.",
+        "The lesion and replay-existence analyses remain separate.",
+        "The objection does not invalidate the title-level conclusion.",
+        "No fraud, misconduct, or clinical harm is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Las ponderaciones del día siguiente respaldan la conclusión sobre reactivación de memoria procedimental.",
+        "consequence": "La evidencia de reactivación necesita un contraste que use ponderaciones comparables bajo la hipótesis nula."
+      },
+      "error_type_label": "Inconsistent reported results or samples",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300075",
+      "title": "Probing inter-areal computations with a two-photon holographic mesoscope",
+      "error_type": "dependent-samples",
+      "journal": "Nature Neuroscience",
+      "publication_date": "2026-08-03",
+      "doi": "10.1038/s41593-026-02350-9",
+      "source_url": "https://www.nature.com/articles/s41593-026-02350-9",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "Pattern comparisons reveal processing differences between neural areas.",
+      "observation": "Figures 3 and 5 use pattern pairs or cells nested within few sessions and two best as infertual replicates.",
+      "consequence": "Generalizing the figures across animals rests on only two mice.",
+      "citation_count": 15,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7172284961",
+      "citations_as_of": "2026-11-25",
+      "location": "Figures 3b and 5d-e, official source workbooks, and supplementary statistical note.",
+      "evidence": [
+        "Figure 3b states Wilcoxon testing across four sessions from two mice.",
+        "The official workbook instead contains six discrimination pairs per session.",
+        "Several published P values reproduce only when 24 dependent pairs are tested.",
+        "With four session means, all six comparisons have exact two-sided P=0.125.",
+        "All session-level directions nevertheless match the published ordering.",
+        "Figure 5d-e tests 287 local and 607 distant cells from six sessions.",
+        "The cell-level Mann-Whitney P values reproduce exactly.",
+        "Session aggregation gives exact two-sided P=0.0625 for both comparisons."
+      ],
+      "limits": [
+        "All Figure 3 session means preserve the reported ordering.",
+        "Five of six Figure 5 sessions preserve direction.",
+        "Figure 3h independently supports one decoding result.",
+        "Session-wise permutations support several connectivity-map structures.",
+        "The instrument's engineering characterization remains independent.",
+        "No fraud, misconduct, or clinical harm is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Las comparaciones entre patrones revelan diferencias de procesamiento entre áreas neuronales.",
+        "observation": "Figures 3 and 5 use pattern pairs or cells nested within few sessions and two mice as inferential replicates.",
+        "consequence": "La generalización interanimal de las figuras depende de sólo dos ratones."
+      },
+      "error_type_label": "Dependent observations treated as independent",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300076",
+      "title": "Early dopamine disruption in the entorhinal cortex of a knock-in model of Alzheimer’s disease",
+      "error_type": "dependent-samples",
+      "journal": "Nature Neuroscience",
+      "publication_date": "2026-04-23",
+      "doi": "10.1038/s41593-026-02260-w",
+      "source_url": "https://www.nature.com/articles/s41593-026-02260-w",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "Neural recordings support recovery of the entorhinal response following L-DOPA.",
+      "observation": "Figure 6 treats 1,000 neuron bootstraps from four mice per group as inferential replicates for L-DOPA neural rescue.",
+      "consequence": "Estimating the precision of the recovery requires four animals per group as well as their neurons.",
+      "citation_count": 5,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7155381817",
+      "citations_as_of": "2026-11-25",
+      "location": "Figure 6i, Bootstrapping analysis, and the abstract's neural-rescue claim.",
+      "evidence": [
+        "Figure 6i analyzes 144 treated and 132 control neurons from only four mice per group.",
+        "The published inference compares 1,000 neuron-resampling results per group.",
+        "Those resamples reuse the same eight independently treated animals.",
+        "Three reported P values fall below the exact 4-versus-4 randomization floor of 0.0286.",
+        "No published Figure 6 neural summary preserves mouse-level replication.",
+        "The paper separately reports mouse-level neural summaries for genotype comparisons."
+      ],
+      "limits": [
+        "Neuron resampling can describe stability conditional on these recordings.",
+        "The pooled neural trajectories may remain directionally consistent across mice.",
+        "Animal-level behavioral rescue in APP-KI mice remains.",
+        "PS19 behavior and optogenetic evidence remain independent.",
+        "The two secondary F/P inconsistencies appear to be transcription errors.",
+        "No misconduct, clinical efficacy, or clinical harm is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Los registros neuronales respaldan recuperación de la respuesta entorrinal tras administrar L-DOPA.",
+        "consequence": "La precisión del rescate debe estimarse con cuatro animales por grupo además de sus neuronas."
+      },
+      "error_type_label": "Dependent observations treated as independent",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300077",
+      "title": "Structure and topography of the synaptic V-ATPase–synaptophysin complex",
+      "error_type": "dependent-samples",
+      "journal": "Nature",
+      "publication_date": "2024-06-05",
+      "doi": "10.1038/s41586-024-07610-x",
+      "source_url": "https://www.nature.com/articles/s41586-024-07610-x",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "Synaptic V-ATPase copy number differs between genotypes.",
+      "observation": "The genotype-level V-ATPase copy-number inference treats 10,000 resamples from one pooled preparation per genotype as independent samples.",
+      "consequence": "A single pooled preparation per genotype leaves biological variation in copy numbers unmeasured.",
+      "citation_count": 74,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4399366554",
+      "citations_as_of": "2026-11-25",
+      "location": "Figure 4b-c, Extended Data Figure 8d-e, Methods, and official bootstrap.R.",
+      "evidence": [
+        "Eight wild-type and two knockout brains were pooled into one preparation per genotype.",
+        "The official code creates 10,000 vesicle-resampling outputs per pooled preparation.",
+        "It then compares those synthetic outputs as test samples with n=10,000.",
+        "The caption calls those bootstrap outputs statistically independent samples.",
+        "Increasing resamples from 100 to 10,000 raises the reproduced t statistic from 127 to 1,328.",
+        "No mouse-linked or independent-preparation copy-number summaries are published."
+      ],
+      "limits": [
+        "The descriptive pooled copy-number difference is large.",
+        "The V-ATPase–synaptophysin structural interface remains independently supported.",
+        "Loss of partner density in knockout vesicles remains descriptive evidence.",
+        "The animal-level seizure-susceptibility experiment remains separate.",
+        "The published correction concerns antibody metadata only.",
+        "No misconduct, fabrication, or clinical harm is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "El número de copias sinápticas de V-ATPasa difiere entre genotipos.",
+        "consequence": "Una preparación combinada por genotipo deja sin estimar la variación biológica del número de copias."
+      },
+      "error_type_label": "Dependent observations treated as independent",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300078",
+      "title": "Thermally induced neuronal plasticity in the hypothalamus mediates heat tolerance",
+      "error_type": "dependent-samples",
+      "journal": "Nature Neuroscience",
+      "publication_date": "2024-12-09",
+      "doi": "10.1038/s41593-024-01830-0",
+      "source_url": "https://www.nature.com/articles/s41593-024-01830-0",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "Hypothalamic electrophysiology distinguishes neural changes associated with heat acclimation.",
+      "observation": "Central electrophysiology treats cells from mouse-assigned acclimation groups as independent replicates.",
+      "consequence": "Comparing temperatures requires variability across mice assigned to each condition.",
+      "citation_count": 40,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4405194690",
+      "citations_as_of": "2026-11-25",
+      "location": "Figures 2a-b and 6c,e; reporting summary; official HeiDATA source tables.",
+      "evidence": [
+        "Heat acclimation is assigned to mice, but central electrophysiology tests cells independently.",
+        "Figure 6c reports 17 cells from two mice versus 19 cells from two mice.",
+        "Its P=0.0201 does not model the two-animal clustering within each group.",
+        "Figure 6e similarly tests six cells from only two mice per condition.",
+        "Figure 2 source rows reproduce published statistics using counts contradicting equal caption counts.",
+        "Deposited rows omit mouse identifiers, preventing a hierarchical reanalysis."
+      ],
+      "limits": [
+        "The audit does not show the cellular effect is absent.",
+        "Exact permutation floors are resolution bounds, not corrected parametric P values.",
+        "A definitive hierarchical analysis needs missing mouse identifiers.",
+        "Mouse-aggregated primary, pharmacological, and knockdown results remain supportive.",
+        "The TRPM2 wording contradiction is peripheral and not the accepted objection.",
+        "No misconduct, harm, or overall invalidation is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "La electrofisiología hipotalámica distingue los cambios neuronales relacionados con la aclimatación térmica.",
+        "consequence": "La evidencia entre temperaturas necesita variabilidad entre ratones asignados a cada condición."
+      },
+      "error_type_label": "Dependent observations treated as independent",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300079",
+      "title": "Critical role for a high-plasticity cell state in lung cancer",
+      "error_type": "dependent-samples",
+      "journal": "Nature",
+      "publication_date": "2026-01-21",
+      "doi": "10.1038/s41586-025-09985-x",
+      "source_url": "https://www.nature.com/articles/s41586-025-09985-x",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "Phenotypic volume distinguishes cellular plasticity states in lung cancer.",
+      "observation": "Central figures test 1,000 cell-resampling draws from pooled mice as inferential replicates.",
+      "consequence": "The intervals describe pooled cells. The size of the effect across mice remains open.",
+      "citation_count": 46,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W7125396466",
+      "citations_as_of": "2026-11-25",
+      "location": "Figures 2g,h,k and 4c; Extended Data Figure 9n; fixed official notebooks.",
+      "evidence": [
+        "The fixed code pools cells across mice before estimating phenotypic volume.",
+        "It generates 1,000 cell-bootstrap values from each pooled condition.",
+        "Those synthetic values are exported for ANOVA and multiple comparisons.",
+        "Every displayed Figure 2 phenotypic-volume comparison is P<0.0001.",
+        "The same method recurs in Figure 4c treatment and Extended Data 9n ablation analyses.",
+        "No mouse-linked phenotypic-volume sensitivity analysis is published."
+      ],
+      "limits": [
+        "The descriptive lineage transitions remain visible.",
+        "Animal-level growth, ablation, CAR-T, and combination-therapy outcomes remain separate.",
+        "The directions may survive hierarchical reanalysis.",
+        "Exact floors are pairwise randomization-resolution bounds, not universal parametric limits.",
+        "A definitive reanalysis requires mouse-linked cell matrices.",
+        "No clinical harm, fraud, misconduct, or overall invalidation is inferred."
+      ],
+      "response_status": "Technical response received",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "El volumen fenotípico distingue estados de plasticidad celular en cáncer pulmonar.",
+        "consequence": "Los intervalos describen células agrupadas y dejan abierta la variación del efecto entre ratones."
+      },
+      "error_type_label": "Dependent observations treated as independent",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300080",
+      "title": "Climbing fibers provide essential instructive signals for associative learning",
+      "error_type": "statistical-inference",
+      "journal": "Nature Neuroscience",
+      "publication_date": "2024-04-02",
+      "doi": "10.1038/s41593-024-01594-7",
+      "source_url": "https://www.nature.com/articles/s41593-024-01594-7",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "A cell comparison in Figure 6f supports an instructive climbing-fiber signal.",
+      "observation": "Figure 6f reports P=0.00003, but official cell values reproduce P=0.008787.",
+      "consequence": "The difference retains nominal significance but gives p≈0.0088 versus the published 0.00003.",
+      "citation_count": 52,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4393397117",
+      "citations_as_of": "2026-11-25",
+      "location": "Figure 6e-f, legend, Methods, official GIN archive, and both preprint versions.",
+      "evidence": [
+        "Figure 6f specifies a two-sample Student t-test across 26 versus 15 cells.",
+        "Official values reproduce t(39)=2.7588 and two-sided P=0.008787.",
+        "The paper instead reports P=0.00003 for that comparison.",
+        "The adjacent Figure 6e extraction reproduces its published rounded P=0.04.",
+        "Welch, transformations, Mann-Whitney, recording, trial, and weighting alternatives do not explain 0.00003.",
+        "The same contrast also nests cells within four versus five mice."
+      ],
+      "limits": [
+        "The cell-level direction remains and P=0.008787.",
+        "The ratio between P values is not an effect-size ratio.",
+        "Mouse labels are unavailable for hierarchical reconstruction.",
+        "The effect may survive mouse-level analysis.",
+        "Independent behavioural and optogenetic evidence remains supportive.",
+        "No misconduct, fabrication, or overall invalidation is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Una comparación celular de la figura 6f respalda la señal instructiva de fibras trepadoras.",
+        "consequence": "La diferencia conserva significación nominal, con p≈0,0088 frente al 0,00003 publicado."
+      },
+      "error_type_label": "Statistical tests and uncertainty",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300082",
+      "title": "A circuit that integrates drive state and social contact to gate mating",
+      "error_type": "dependent-samples",
+      "journal": "Nature",
+      "publication_date": "2025-09-03",
+      "doi": "10.1038/s41586-025-09327-x",
+      "source_url": "https://www.nature.com/articles/s41586-025-09327-x",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "Circuit recordings link motivational state to social decisions.",
+      "observation": "Central neural infences repeatedly treat cells nested within light as independent replicates.",
+      "consequence": "Uncertainty about the circuit response depends on differences between animals.",
+      "citation_count": 14,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4413946375",
+      "citations_as_of": "2026-11-25",
+      "location": "Figures 1–3, Extended Data Figure 4, Methods, and Supplementary Table 2.",
+      "evidence": [
+        "Figure 2 uses 159 neurons from nine mice with cell-indexed denominator degrees of freedom.",
+        "Figure 2m compares 40 and 73 neurons from only four mice.",
+        "Figure 3 repeats cell-level inference across seven or four mice.",
+        "No public cell-to-mouse mapping permits hierarchical sensitivity analysis.",
+        "Animal-level behaviour, tracing, and photometry preserve the broader circuit conclusion."
+      ],
+      "limits": [
+        "Neurons are meaningful observational units for population estimands.",
+        "Interleaved trials strengthen within-recording contrasts.",
+        "Mouse-only exact floors do not prove published P values impossible.",
+        "Large effects may survive hierarchical analysis.",
+        "No fraud, harm, or overall invalidation is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Los registros de un circuito vinculan el estado motivacional con las decisiones sociales.",
+        "observation": "Central neural inferences repeatedly treat cells nested within mice as independent replicates.",
+        "consequence": "La incertidumbre sobre la respuesta del circuito depende de diferencias entre animales."
+      },
+      "error_type_label": "Dependent observations treated as independent",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300084",
+      "title": "A cortical circuit for audio-visual predictions",
+      "error_type": "dependent-samples",
+      "journal": "Nature Neuroscience",
+      "publication_date": "2021-12-02",
+      "doi": "10.1038/s41593-021-00974-7",
+      "source_url": "https://www.nature.com/articles/s41593-021-00974-7",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The cortical circuit shows distinct responses during audiovisual prediction.",
+      "observation": "Central neural-population tests treat thousands of neurons or axons from five to ten mice as independent observations.",
+      "consequence": "Between-animal precision rests on five to ten mice despite thousands of recorded neurons.",
+      "citation_count": 129,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W3215253112",
+      "citations_as_of": "2026-11-25",
+      "location": "Figures 1–3, Extended Data Figures 2 and 5, Methods, and reporting summary.",
+      "evidence": [
+        "Figure 1 tests 1,548 neurons from ten mice and reports neuron-level P=4.77e-28.",
+        "Figure 2 tests 2,927 to 4,130 axons from six or seven mice.",
+        "Figure 3 repeats unit-level inference across 563 or 1,548 neurons.",
+        "The published tests omit mouse, field, session, and experimental-series clustering.",
+        "Mouse-level analyses and public raw data preserve substantial supporting evidence."
+      ],
+      "limits": [
+        "Neurons and axons remain meaningful observational units.",
+        "Mouse-level analyses support several effect directions.",
+        "Public raw data could permit a future hierarchical reanalysis.",
+        "Large effects may survive hierarchical analysis.",
+        "No fraud, harm, or overall invalidation is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "El circuito cortical muestra respuestas diferenciadas durante la predicción audiovisual.",
+        "consequence": "La precisión entre animales depende de cinco a diez ratones, aunque se registraron miles de neuronas."
+      },
+      "error_type_label": "Dependent observations treated as independent",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300085",
+      "title": "A NPAS4-NuA4 complex couples synaptic activity to DNA repair",
+      "error_type": "dependent-samples",
+      "journal": "Nature",
+      "publication_date": "2023-02-15",
+      "doi": "10.1038/s41586-023-05711-7",
+      "source_url": "https://www.nature.com/articles/s41586-023-05711-7",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "The analysis compares responses to synaptic activity after altering NPAS4 or Tip60.",
+      "observation": "The differential analysis uses nested nuclei as independent replicates.",
+      "consequence": "The comparison needs to account for paired hemispheres and the small number of animals.",
+      "citation_count": 134,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4320913125",
+      "citations_as_of": "2026-11-25",
+      "location": "Figure 2b-c, Extended Data Figure 5, Methods, and Supplementary Table 3.",
+      "evidence": [
+        "Figure 2 reports 32,418 nuclei from two Npas4 mice.",
+        "Figure 2 reports 44,511 nuclei from three Tip60 mice.",
+        "Cre and DeltaCre were assigned to contralateral hemispheres within mice.",
+        "Seurat FindMarkers tested nuclei without a mouse blocking term.",
+        "Exact paired sign-flip inference cannot reach P<0.01 with two or three mice."
+      ],
+      "limits": [
+        "No mouse-level pseudobulk differential-expression analysis was reconstructed.",
+        "Direction and effect sizes may remain biologically real.",
+        "Independent assays support the broader NPAS4-NuA4 mechanism.",
+        "The finding does not establish that every reported target is false.",
+        "No fraud, harm, or overall invalidation is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "El análisis compara respuestas a la actividad sináptica tras alterar NPAS4 o Tip60.",
+        "observation": "La inferencia diferencial usa núcleos anidados como réplicas independientes.",
+        "consequence": "La evidencia diferencial debe considerar el emparejamiento hemisférico y los pocos animales por contraste."
+      },
+      "error_type_label": "Dependent observations treated as independent",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300086",
+      "title": "Neural circuit basis of placebo pain relief",
+      "error_type": "reporting",
+      "journal": "Nature",
+      "publication_date": "2024-07-24",
+      "doi": "10.1038/s41586-024-07816-z",
+      "source_url": "https://www.nature.com/articles/s41586-024-07816-z",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "Optogenetic manipulations identify a circuit involved in placebo analgesia.",
+      "observation": "Official Figure 3 data contradict reported sample sizes and cannot reproduce central optogenetic statistics.",
+      "consequence": "The available data retain a directional effect but do not verify the main numerical results.",
+      "citation_count": 97,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4400949161",
+      "citations_as_of": "2026-11-25",
+      "location": "Figure 3d and 3g captions, official Figure 3 source workbook, and released behavioral code.",
+      "evidence": [
+        "Figure 3d captions report 29 mice across three groups.",
+        "Its official source sheet contains 15 mice and no ChR2 group.",
+        "Figure 3g captions report 29 mice, while its sheet contains 21.",
+        "Published F(2,26)=25.98 implies P=6.31e-7, not 1.3e-9.",
+        "Reanalysis of the available 21 mice preserves a large directional effect."
+      ],
+      "limits": [
+        "The public workbook may be incomplete rather than the analysis dataset.",
+        "The finding does not show that missing mice were never studied.",
+        "Available Figure 3g data preserve the reported direction and significance.",
+        "Independent experiments support the broader circuit conclusion.",
+        "No fraud, clinical harm, or overall invalidation is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Las manipulaciones optogenéticas identifican un circuito implicado en analgesia por placebo.",
+        "consequence": "Los datos disponibles conservan un efecto direccional, pero no verifican las cifras principales."
+      },
+      "error_type_label": "Inconsistent reported results or samples",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300087",
+      "title": "A foundation model to predict and capture human cognition",
+      "error_type": "metrics",
+      "journal": "Nature",
+      "publication_date": "2025-07-02",
+      "doi": "10.1038/s41586-025-09215-4",
+      "source_url": "https://www.nature.com/articles/s41586-025-09215-4",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "Pearson correlation measures similarity between model representations and brain activity.",
+      "observation": "Figure 4b reports Pearson correlations, but official code computes R-squared.",
+      "consequence": "The figure measures predictive fit using R², which can change the alignment comparison.",
+      "citation_count": 383,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4411932262",
+      "citations_as_of": "2026-11-25",
+      "location": "Figure 4b, Extended Data Figure 6, neural/fit.py, neural/combine.py, and camera_ready/fig4.py.",
+      "evidence": [
+        "Figure 4b, its caption and Methods call the score Pearson correlation.",
+        "Official fit.py imports and calculates sklearn.metrics.r2_score.",
+        "Official combine.py aggregates the resulting r2_scores arrays.",
+        "Perfectly correlated vectors can have Pearson=1 and R-squared=0.",
+        "Released tests flatten 11,374 paired region-participant cells per layer."
+      ],
+      "limits": [
+        "The exact script aggregating final Schaefer outputs is unavailable.",
+        "A private corrected Pearson pipeline cannot be completely excluded.",
+        "Participant-level inference preserves Centaur's advantage at layers 10 through 40.",
+        "Behavioral results and Figure 4c use separate pipelines.",
+        "No misconduct or general paper invalidation is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "La correlación de Pearson cuantifica la semejanza entre representaciones del modelo y actividad cerebral.",
+        "consequence": "La figura mide ajuste predictivo mediante R² y puede cambiar la comparación de alineación."
+      },
+      "error_type_label": "Metrics and measurement",
+      "included_in_citation_reach": true
+    },
+    {
+      "id": "L300088",
+      "title": "Oligodendrocyte–axon metabolic coupling is mediated by extracellular K+ and maintains axonal health",
+      "error_type": "dependent-samples",
+      "journal": "Nature Neuroscience",
+      "publication_date": "2024-01-24",
+      "doi": "10.1038/s41593-023-01558-3",
+      "source_url": "https://www.nature.com/articles/s41593-023-01558-3",
+      "area": "Unclassified",
+      "severity": "Medium",
+      "study_claim": "Calcium recordings support a coupling mechanism between oligodendrocytes and axons.",
+      "observation": "Central calcium-mechanism tests use cells nested within two to eight light without modeling mouse or nerve cluster.",
+      "consequence": "Precision of the calcium component depends on animals and nerves shared across measured cells.",
+      "citation_count": 148,
+      "citation_source": "OpenAlex",
+      "citation_url": "https://openalex.org/W4391169202",
+      "citations_as_of": "2026-11-25",
+      "location": "Figures 1–2, Extended Data Figures 2, 4, and 5, legends, Methods, and reporting summary.",
+      "evidence": [
+        "Figure 1 tests 44 to 108 cells from three to eight mice.",
+        "Figure 2 tests 35 to 72 cells from three to five mice.",
+        "Several extended experiments test 31 to 77 cells from two to four mice.",
+        "Cell-level tests omit mouse and shared optic-nerve preparation clustering.",
+        "Later mouse-level metabolic and genetic results preserve the broader model."
+      ],
+      "limits": [
+        "Large calcium effects may survive hierarchical analysis.",
+        "Mouse-level results support potassium-linked metabolic coupling.",
+        "The public data lack cell-to-mouse and cell-to-nerve mappings.",
+        "The finding does not show that oligodendrocytes lack calcium responses.",
+        "No fraud, clinical harm, or overall invalidation is inferred."
+      ],
+      "response_status": "No scientific response recorded",
+      "public_journal_correction": "Unverified",
+      "original_wording": {
+        "study_claim": "Los registros de calcio respaldan el mecanismo de acoplamiento entre oligodendrocitos y axones.",
+        "observation": "Central calcium-mechanism tests use cells nested within two to eight mice without modeling mouse or nerve clustering.",
+        "consequence": "La precisión del componente cálcico necesita considerar animales y nervios compartidos entre células."
+      },
+      "error_type_label": "Dependent observations treated as independent",
+      "included_in_citation_reach": true
+    },
+    {
       "id": "XM10",
       "title": "Stereographic Spherical Sliced Wasserstein Distances",
       "error_type": "theory",
@@ -15385,14 +16030,14 @@
         "citations": 566
       },
       "reporting": {
-        "papers": 14,
-        "with_count": 14,
-        "citations": 1331
+        "papers": 16,
+        "with_count": 16,
+        "citations": 1439
       },
       "statistical-inference": {
-        "papers": 32,
-        "with_count": 32,
-        "citations": 3706
+        "papers": 33,
+        "with_count": 33,
+        "citations": 3758
       },
       "data-handling": {
         "papers": 9,
@@ -15405,20 +16050,20 @@
         "citations": 1975
       },
       "metrics": {
-        "papers": 21,
-        "with_count": 20,
-        "citations": 2531
+        "papers": 22,
+        "with_count": 21,
+        "citations": 2914
       },
       "dependent-samples": {
-        "papers": 32,
-        "with_count": 32,
-        "citations": 3609
+        "papers": 43,
+        "with_count": 43,
+        "citations": 4380
       }
     },
-    "included_papers": 266,
+    "included_papers": 281,
     "excluded_rectified_papers": 1,
-    "papers_with_count": 257,
-    "citations": 23935,
+    "papers_with_count": 272,
+    "citations": 25249,
     "sources": [
       "Crossref",
       "OpenAIRE",
